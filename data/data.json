@@ -1,0 +1,2724 @@
+[
+  {
+    "name": "Salesforce",
+    "category": "CRM and Sales",
+    "one_liner": "Enterprise CRM platform for sales, service, marketing, and commerce",
+    "auth_methods": [
+      "OAuth2"
+    ],
+    "access_model": "self_serve_trial",
+    "api_surface": "public_rest",
+    "api_breadth_note": "Extensive REST + SOAP APIs, 50+ resource objects, Bulk API, Streaming API",
+    "mcp_status": "community_mcp_exists",
+    "buildability_verdict": "ready_today",
+    "main_blocker": "",
+    "evidence_url": "https://developer.salesforce.com/docs/atlas.en-us.api_rest.meta/api_rest/intro_rest.htm",
+    "confidence": "inferred",
+    "fetch_meta": {
+      "docs_status": 200,
+      "docs_fetched": false,
+      "body_length": 17844,
+      "parse_signals": [
+        "Fallback reason: Well-documented enterprise platform with extensive public developer documentation"
+      ],
+      "error": "No API signals found in HTML"
+    }
+  },
+  {
+    "name": "HubSpot",
+    "category": "CRM and Sales",
+    "one_liner": "Reference documentation for HubSpot's date-versioned APIs, introduced with the 2026-03 release.",
+    "auth_methods": [
+      "other/none-documented"
+    ],
+    "access_model": "self_serve_free",
+    "api_surface": "public_rest",
+    "api_breadth_note": "Found ~10+ documented endpoints",
+    "mcp_status": "community_mcp_exists",
+    "buildability_verdict": "ready_today",
+    "main_blocker": "",
+    "evidence_url": "https://developers.hubspot.com/docs/api-reference/latest/overview",
+    "confidence": "verified",
+    "fetch_meta": {
+      "docs_status": 200,
+      "docs_fetched": true,
+      "body_length": 2673868,
+      "parse_signals": [
+        "Found API surface: public_rest"
+      ],
+      "error": null
+    }
+  },
+  {
+    "name": "Pipedrive",
+    "category": "CRM and Sales",
+    "one_liner": "This Pipedrive API reference and documentation helps you implement the RESTful Pipedrive API, enabling developers to build integrations with Pipedrive...",
+    "auth_methods": [
+      "OAuth2"
+    ],
+    "access_model": "self_serve_trial",
+    "api_surface": "public_rest",
+    "api_breadth_note": "",
+    "mcp_status": "community_mcp_exists",
+    "buildability_verdict": "ready_today",
+    "main_blocker": "",
+    "evidence_url": "https://developers.pipedrive.com/docs/api/v1",
+    "confidence": "verified",
+    "fetch_meta": {
+      "docs_status": 200,
+      "docs_fetched": true,
+      "body_length": 1750157,
+      "parse_signals": [
+        "Found auth: OAuth2",
+        "Found access model: self_serve_trial via /pricing/i",
+        "Found API surface: public_rest",
+        "Found API surface: public_rest"
+      ],
+      "error": null
+    }
+  },
+  {
+    "name": "Attio",
+    "category": "CRM and Sales",
+    "one_liner": "Start building Attio Apps",
+    "auth_methods": [
+      "other/none-documented"
+    ],
+    "access_model": "self_serve_free",
+    "api_surface": "public_rest",
+    "api_breadth_note": "",
+    "mcp_status": "community_mcp_exists",
+    "buildability_verdict": "ready_today",
+    "main_blocker": "",
+    "evidence_url": "https://docs.attio.com/docs/overview",
+    "confidence": "verified",
+    "fetch_meta": {
+      "docs_status": 200,
+      "docs_fetched": true,
+      "body_length": 361170,
+      "parse_signals": [
+        "Found API surface: public_rest"
+      ],
+      "error": null
+    }
+  },
+  {
+    "name": "Twenty",
+    "category": "CRM and Sales",
+    "one_liner": "Open-source CRM alternative to Salesforce",
+    "auth_methods": [
+      "API key",
+      "token"
+    ],
+    "access_model": "self_serve_free",
+    "api_surface": "both",
+    "api_breadth_note": "REST + GraphQL APIs, open-source self-hostable, full CRUD on all objects",
+    "mcp_status": "none_found",
+    "buildability_verdict": "ready_today",
+    "main_blocker": "",
+    "evidence_url": "https://docs.twenty.com/developers/rest-api",
+    "confidence": "inferred",
+    "fetch_meta": {
+      "docs_status": 404,
+      "docs_fetched": false,
+      "body_length": 0,
+      "parse_signals": [
+        "Fallback reason: Open-source project with public GitHub repo and docs"
+      ],
+      "error": "HTTP Status 404"
+    }
+  },
+  {
+    "name": "Podio",
+    "category": "CRM and Sales",
+    "one_liner": "Flexible work management and collaboration platform by Citrix",
+    "auth_methods": [
+      "OAuth2"
+    ],
+    "access_model": "self_serve_free",
+    "api_surface": "public_rest",
+    "api_breadth_note": "REST API covering apps, items, tasks, files, comments, organizations",
+    "mcp_status": "none_found",
+    "buildability_verdict": "ready_today",
+    "main_blocker": "",
+    "evidence_url": "https://developers.podio.com/doc/",
+    "confidence": "inferred",
+    "fetch_meta": {
+      "docs_status": 200,
+      "docs_fetched": false,
+      "body_length": 19167,
+      "parse_signals": [
+        "Found auth: OAuth2",
+        "Found auth: API key",
+        "Found access model: self_serve_trial via /pricing/i",
+        "Fallback reason: Established platform with developer documentation"
+      ],
+      "error": "No API signals found in HTML"
+    }
+  },
+  {
+    "name": "Zoho CRM",
+    "category": "CRM and Sales",
+    "one_liner": "Use Zoho CRM's V7 APIs to create custom solutions to your requirements and integrate third-party applications seamlessly with Zoho CRM.",
+    "auth_methods": [
+      "other/none-documented"
+    ],
+    "access_model": "self_serve_free",
+    "api_surface": "public_rest",
+    "api_breadth_note": "",
+    "mcp_status": "none_found",
+    "buildability_verdict": "ready_today",
+    "main_blocker": "",
+    "evidence_url": "https://www.zoho.com/crm/developer/docs/api/v7/",
+    "confidence": "verified",
+    "fetch_meta": {
+      "docs_status": 200,
+      "docs_fetched": true,
+      "body_length": 8248,
+      "parse_signals": [
+        "Found API surface: public_rest"
+      ],
+      "error": null
+    }
+  },
+  {
+    "name": "Close",
+    "category": "CRM and Sales",
+    "one_liner": "Build integrations, automate workflows, and extend Close for your team.",
+    "auth_methods": [
+      "OAuth2",
+      "API key"
+    ],
+    "access_model": "self_serve_trial",
+    "api_surface": "public_rest",
+    "api_breadth_note": "",
+    "mcp_status": "community_mcp_exists",
+    "buildability_verdict": "ready_today",
+    "main_blocker": "",
+    "evidence_url": "https://developer.close.com/",
+    "confidence": "verified",
+    "fetch_meta": {
+      "docs_status": 200,
+      "docs_fetched": true,
+      "body_length": 436967,
+      "parse_signals": [
+        "Found auth: OAuth2",
+        "Found auth: API key",
+        "Found access model: self_serve_trial via /pricing/i",
+        "Found API surface: public_rest",
+        "Found API surface: public_rest"
+      ],
+      "error": null
+    }
+  },
+  {
+    "name": "Copper",
+    "category": "CRM and Sales",
+    "one_liner": "Google Workspace-native CRM",
+    "auth_methods": [
+      "API key"
+    ],
+    "access_model": "self_serve_trial",
+    "api_surface": "public_rest",
+    "api_breadth_note": "REST API for people, companies, opportunities, tasks, projects",
+    "mcp_status": "none_found",
+    "buildability_verdict": "ready_today",
+    "main_blocker": "",
+    "evidence_url": "https://developer.copper.com/",
+    "confidence": "inferred",
+    "fetch_meta": {
+      "docs_status": 200,
+      "docs_fetched": false,
+      "body_length": 71309,
+      "parse_signals": [
+        "Found auth: OAuth2",
+        "Fallback reason: Developer documentation available for REST API"
+      ],
+      "error": "No API signals found in HTML"
+    }
+  },
+  {
+    "name": "DealCloud",
+    "category": "CRM and Sales",
+    "one_liner": "Deal and relationship management platform for capital markets",
+    "auth_methods": [
+      "API key",
+      "token"
+    ],
+    "access_model": "partner_gated_contact_sales",
+    "api_surface": "public_rest",
+    "api_breadth_note": "REST API for entries, fields, queries — enterprise-focused",
+    "mcp_status": "none_found",
+    "buildability_verdict": "possible_with_workaround",
+    "main_blocker": "API access requires approval or partnership.",
+    "evidence_url": "https://api.docs.dealcloud.com/",
+    "confidence": "inferred",
+    "fetch_meta": {
+      "docs_status": 200,
+      "docs_fetched": false,
+      "body_length": 110739,
+      "parse_signals": [
+        "Found auth: API key",
+        "Fallback reason: Enterprise platform, API access typically requires sales contact"
+      ],
+      "error": "No API signals found in HTML"
+    }
+  },
+  {
+    "name": "Zendesk",
+    "category": "Support and Helpdesk",
+    "one_liner": "Developer documentation for products at Zendesk",
+    "auth_methods": [
+      "other/none-documented"
+    ],
+    "access_model": "self_serve_free",
+    "api_surface": "public_rest",
+    "api_breadth_note": "",
+    "mcp_status": "community_mcp_exists",
+    "buildability_verdict": "ready_today",
+    "main_blocker": "",
+    "evidence_url": "https://developer.zendesk.com/api-reference/",
+    "confidence": "verified",
+    "fetch_meta": {
+      "docs_status": 200,
+      "docs_fetched": true,
+      "body_length": 87019,
+      "parse_signals": [
+        "Found API surface: public_rest"
+      ],
+      "error": null
+    }
+  },
+  {
+    "name": "Intercom",
+    "category": "Support and Helpdesk",
+    "one_liner": "Customer messaging platform for sales, marketing, and support",
+    "auth_methods": [
+      "OAuth2",
+      "token"
+    ],
+    "access_model": "self_serve_trial",
+    "api_surface": "public_rest",
+    "api_breadth_note": "REST API v2 for contacts, conversations, messages, articles, teams",
+    "mcp_status": "none_found",
+    "buildability_verdict": "ready_today",
+    "main_blocker": "",
+    "evidence_url": "https://developers.intercom.com/docs/references/rest-api/api.intercom.io",
+    "confidence": "inferred",
+    "fetch_meta": {
+      "docs_status": 200,
+      "docs_fetched": false,
+      "body_length": 366456,
+      "parse_signals": [
+        "Fallback reason: Well-documented REST API with developer portal"
+      ],
+      "error": "No API signals found in HTML"
+    }
+  },
+  {
+    "name": "Freshdesk",
+    "category": "Support and Helpdesk",
+    "one_liner": "Freshdesk API",
+    "auth_methods": [
+      "API key"
+    ],
+    "access_model": "paid_plan_required",
+    "api_surface": "public_rest",
+    "api_breadth_note": "",
+    "mcp_status": "community_mcp_exists",
+    "buildability_verdict": "ready_today",
+    "main_blocker": "",
+    "evidence_url": "https://developers.freshdesk.com/api/",
+    "confidence": "verified",
+    "fetch_meta": {
+      "docs_status": 200,
+      "docs_fetched": true,
+      "body_length": 3228565,
+      "parse_signals": [
+        "Found auth: API key",
+        "Found access model: paid_plan_required via /enterprise plan/i",
+        "Found API surface: public_rest",
+        "Found API surface: public_rest"
+      ],
+      "error": null
+    }
+  },
+  {
+    "name": "Front",
+    "category": "Support and Helpdesk",
+    "one_liner": "Here is Front's Core API, a backend API that gives comprehensive control over all entities in Front from Contacts to Comments. Guides Refer to the fol...",
+    "auth_methods": [
+      "OAuth2"
+    ],
+    "access_model": "self_serve_free",
+    "api_surface": "public_rest",
+    "api_breadth_note": "",
+    "mcp_status": "community_mcp_exists",
+    "buildability_verdict": "ready_today",
+    "main_blocker": "",
+    "evidence_url": "https://dev.frontapp.com/reference/introduction",
+    "confidence": "verified",
+    "fetch_meta": {
+      "docs_status": 200,
+      "docs_fetched": true,
+      "body_length": 118168,
+      "parse_signals": [
+        "Found auth: OAuth2",
+        "Found API surface: public_rest",
+        "Found API surface: public_rest"
+      ],
+      "error": null
+    }
+  },
+  {
+    "name": "Pylon",
+    "category": "Support and Helpdesk",
+    "one_liner": "B2B customer support platform with Slack/Teams integration",
+    "auth_methods": [
+      "API key"
+    ],
+    "access_model": "self_serve_trial",
+    "api_surface": "partial/undocumented",
+    "api_breadth_note": "Limited public API documentation, primarily webhook-based integrations",
+    "mcp_status": "community_mcp_exists",
+    "buildability_verdict": "possible_with_workaround",
+    "main_blocker": "API is undocumented or limited.",
+    "evidence_url": "https://docs.usepylon.com/pylon-docs",
+    "confidence": "inferred",
+    "fetch_meta": {
+      "docs_status": 200,
+      "docs_fetched": false,
+      "body_length": 699215,
+      "parse_signals": [
+        "Fallback reason: Newer platform with limited public API surface"
+      ],
+      "error": "No API signals found in HTML"
+    }
+  },
+  {
+    "name": "LiveAgent",
+    "category": "Support and Helpdesk",
+    "one_liner": "Help desk and live chat software",
+    "auth_methods": [
+      "API key"
+    ],
+    "access_model": "self_serve_trial",
+    "api_surface": "public_rest",
+    "api_breadth_note": "REST API for tickets, agents, departments, filters, tags, predefined answers",
+    "mcp_status": "none_found",
+    "buildability_verdict": "ready_today",
+    "main_blocker": "",
+    "evidence_url": "https://www.liveagent.com/features/api/",
+    "confidence": "inferred",
+    "fetch_meta": {
+      "docs_status": 200,
+      "docs_fetched": false,
+      "body_length": 295293,
+      "parse_signals": [
+        "Found access model: self_serve_trial via /trial/i",
+        "Fallback reason: API documentation available on developer site"
+      ],
+      "error": "No API signals found in HTML"
+    }
+  },
+  {
+    "name": "Plain",
+    "category": "Support and Helpdesk",
+    "one_liner": "An overview of Plain's GraphQL API.",
+    "auth_methods": [
+      "OAuth2",
+      "API key",
+      "token"
+    ],
+    "access_model": "self_serve_free",
+    "api_surface": "public_graphql",
+    "api_breadth_note": "",
+    "mcp_status": "community_mcp_exists",
+    "buildability_verdict": "ready_today",
+    "main_blocker": "",
+    "evidence_url": "https://www.plain.com/docs/graphql/introduction",
+    "confidence": "verified",
+    "fetch_meta": {
+      "docs_status": 200,
+      "docs_fetched": true,
+      "body_length": 312383,
+      "parse_signals": [
+        "Found auth: OAuth2",
+        "Found auth: API key",
+        "Found auth: token",
+        "Found API surface: public_graphql"
+      ],
+      "error": null
+    }
+  },
+  {
+    "name": "Help Scout",
+    "category": "Support and Helpdesk",
+    "one_liner": "Help desk and knowledge base platform for growing teams",
+    "auth_methods": [
+      "OAuth2",
+      "API key"
+    ],
+    "access_model": "self_serve_trial",
+    "api_surface": "public_rest",
+    "api_breadth_note": "REST API for conversations, customers, mailboxes, tags, webhooks",
+    "mcp_status": "community_mcp_exists",
+    "buildability_verdict": "ready_today",
+    "main_blocker": "",
+    "evidence_url": "https://developer.helpscout.com/",
+    "confidence": "inferred",
+    "fetch_meta": {
+      "docs_status": 200,
+      "docs_fetched": false,
+      "body_length": 8676,
+      "parse_signals": [
+        "Fallback reason: Developer portal with REST API docs"
+      ],
+      "error": "No API signals found in HTML"
+    }
+  },
+  {
+    "name": "Gorgias",
+    "category": "Support and Helpdesk",
+    "one_liner": "📘 Before you start: Please make sure to check out our Quickstart guide to make sure you understand the difference between Private and Public apps and...",
+    "auth_methods": [
+      "other/none-documented"
+    ],
+    "access_model": "self_serve_free",
+    "api_surface": "public_rest",
+    "api_breadth_note": "",
+    "mcp_status": "none_found",
+    "buildability_verdict": "ready_today",
+    "main_blocker": "",
+    "evidence_url": "https://developers.gorgias.com/reference/introduction",
+    "confidence": "verified",
+    "fetch_meta": {
+      "docs_status": 200,
+      "docs_fetched": true,
+      "body_length": 115243,
+      "parse_signals": [
+        "Found API surface: public_rest",
+        "Found API surface: public_rest",
+        "Found API surface: public_rest"
+      ],
+      "error": null
+    }
+  },
+  {
+    "name": "Gladly",
+    "category": "Support and Helpdesk",
+    "one_liner": "A tool in the Support and Helpdesk category.",
+    "auth_methods": [
+      "Basic",
+      "token"
+    ],
+    "access_model": "self_serve_free",
+    "api_surface": "public_rest",
+    "api_breadth_note": "",
+    "mcp_status": "none_found",
+    "buildability_verdict": "ready_today",
+    "main_blocker": "",
+    "evidence_url": "https://developer.gladly.com/rest/",
+    "confidence": "verified",
+    "fetch_meta": {
+      "docs_status": 200,
+      "docs_fetched": true,
+      "body_length": 2220432,
+      "parse_signals": [
+        "Found auth: Basic",
+        "Found auth: token",
+        "Found API surface: public_rest",
+        "Found API surface: public_rest",
+        "Found API surface: public_rest"
+      ],
+      "error": null
+    }
+  },
+  {
+    "name": "Slack",
+    "category": "Communications and Messaging",
+    "one_liner": "Business messaging and collaboration platform",
+    "auth_methods": [
+      "OAuth2",
+      "token"
+    ],
+    "access_model": "self_serve_free",
+    "api_surface": "public_rest",
+    "api_breadth_note": "200+ Web API methods, Events API, RTM API, Block Kit, Slash Commands",
+    "mcp_status": "official_mcp_exists",
+    "buildability_verdict": "ready_today",
+    "main_blocker": "",
+    "evidence_url": "https://docs.slack.dev/reference/methods/",
+    "confidence": "inferred",
+    "fetch_meta": {
+      "docs_status": 200,
+      "docs_fetched": false,
+      "body_length": 43810,
+      "parse_signals": [
+        "Found auth: OAuth2",
+        "Fallback reason: Extensive free-tier API with comprehensive docs"
+      ],
+      "error": "No API signals found in HTML"
+    }
+  },
+  {
+    "name": "Twilio",
+    "category": "Communications and Messaging",
+    "one_liner": "Learn how to authenticate your requests to the Twilio APIs, what content type to use for API requests, and how the Twilio APIs handle webhooks.",
+    "auth_methods": [
+      "other/none-documented"
+    ],
+    "access_model": "self_serve_trial",
+    "api_surface": "public_rest",
+    "api_breadth_note": "",
+    "mcp_status": "none_found",
+    "buildability_verdict": "ready_today",
+    "main_blocker": "",
+    "evidence_url": "https://www.twilio.com/docs/usage/api",
+    "confidence": "verified",
+    "fetch_meta": {
+      "docs_status": 200,
+      "docs_fetched": true,
+      "body_length": 158595,
+      "parse_signals": [
+        "Found access model: self_serve_trial via /trial/i",
+        "Found API surface: public_rest"
+      ],
+      "error": null
+    }
+  },
+  {
+    "name": "Zoho Cliq",
+    "category": "Communications and Messaging",
+    "one_liner": "A tool in the Communications and Messaging category.",
+    "auth_methods": [
+      "OAuth2",
+      "token"
+    ],
+    "access_model": "self_serve_trial",
+    "api_surface": "public_rest",
+    "api_breadth_note": "",
+    "mcp_status": "none_found",
+    "buildability_verdict": "ready_today",
+    "main_blocker": "",
+    "evidence_url": "https://www.zoho.com/cliq/help/restapi/v2/introduction/",
+    "confidence": "verified",
+    "fetch_meta": {
+      "docs_status": 200,
+      "docs_fetched": true,
+      "body_length": 121355,
+      "parse_signals": [
+        "Found auth: OAuth2",
+        "Found auth: token",
+        "Found access model: self_serve_trial via /pricing/i",
+        "Found API surface: public_rest",
+        "Found API surface: public_rest",
+        "Found API surface: public_rest",
+        "Found API surface: public_rest"
+      ],
+      "error": null
+    }
+  },
+  {
+    "name": "Lark/Larksuite",
+    "category": "Communications and Messaging",
+    "one_liner": "Enterprise collaboration platform by ByteDance",
+    "auth_methods": [
+      "OAuth2",
+      "token"
+    ],
+    "access_model": "self_serve_free",
+    "api_surface": "public_rest",
+    "api_breadth_note": "Extensive API covering messaging, docs, calendar, approval, HR — 200+ endpoints",
+    "mcp_status": "none_found",
+    "buildability_verdict": "ready_today",
+    "main_blocker": "",
+    "evidence_url": "https://open.larksuite.com/document/server-docs/getting-started/api-overview",
+    "confidence": "inferred",
+    "fetch_meta": {
+      "docs_status": 200,
+      "docs_fetched": false,
+      "body_length": 7322,
+      "parse_signals": [
+        "Fallback reason: Free platform with comprehensive developer docs"
+      ],
+      "error": "No API signals found in HTML"
+    }
+  },
+  {
+    "name": "Pumble",
+    "category": "Communications and Messaging",
+    "one_liner": "Free team messaging app by CAKE.com",
+    "auth_methods": [
+      "other/none-documented"
+    ],
+    "access_model": "self_serve_free",
+    "api_surface": "none_found",
+    "api_breadth_note": "No public API documentation found",
+    "mcp_status": "none_found",
+    "buildability_verdict": "blocked",
+    "main_blocker": "No public API surface found.",
+    "evidence_url": "https://pumble.com/",
+    "confidence": "inferred",
+    "fetch_meta": {
+      "docs_status": 200,
+      "docs_fetched": false,
+      "body_length": 205753,
+      "parse_signals": [
+        "Found access model: self_serve_trial via /pricing/i",
+        "Fallback reason: Consumer messaging app with no documented public API"
+      ],
+      "error": "No API signals found in HTML"
+    }
+  },
+  {
+    "name": "Discord",
+    "category": "Communications and Messaging",
+    "one_liner": "Voice, video, and text communication platform for communities",
+    "auth_methods": [
+      "OAuth2",
+      "token"
+    ],
+    "access_model": "self_serve_free",
+    "api_surface": "public_rest",
+    "api_breadth_note": "REST API + Gateway WebSocket, 100+ endpoints for guilds, channels, messages, interactions",
+    "mcp_status": "community_mcp_exists",
+    "buildability_verdict": "ready_today",
+    "main_blocker": "",
+    "evidence_url": "https://docs.discord.com/developers/intro",
+    "confidence": "inferred",
+    "fetch_meta": {
+      "docs_status": 200,
+      "docs_fetched": false,
+      "body_length": 374760,
+      "parse_signals": [
+        "Found auth: OAuth2",
+        "Fallback reason: Free platform with extensive public API docs"
+      ],
+      "error": "No API signals found in HTML"
+    }
+  },
+  {
+    "name": "Telegram",
+    "category": "Communications and Messaging",
+    "one_liner": "Cloud-based messaging app with bot platform",
+    "auth_methods": [
+      "token"
+    ],
+    "access_model": "self_serve_free",
+    "api_surface": "public_rest",
+    "api_breadth_note": "Bot API with 70+ methods, webhooks, inline mode, payments, games",
+    "mcp_status": "community_mcp_exists",
+    "buildability_verdict": "ready_today",
+    "main_blocker": "",
+    "evidence_url": "https://core.telegram.org/bots/api",
+    "confidence": "inferred",
+    "fetch_meta": {
+      "docs_status": 200,
+      "docs_fetched": false,
+      "body_length": 790302,
+      "parse_signals": [
+        "Found auth: OAuth2",
+        "Fallback reason: Free bot API with comprehensive documentation"
+      ],
+      "error": "No API signals found in HTML"
+    }
+  },
+  {
+    "name": "WhatsApp Business",
+    "category": "Communications and Messaging",
+    "one_liner": "A tool in the Communications and Messaging category.",
+    "auth_methods": [
+      "OAuth2",
+      "token"
+    ],
+    "access_model": "self_serve_trial",
+    "api_surface": "public_rest",
+    "api_breadth_note": "",
+    "mcp_status": "none_found",
+    "buildability_verdict": "ready_today",
+    "main_blocker": "",
+    "evidence_url": "https://developers.facebook.com/documentation/business-messaging/whatsapp/about-the-platform",
+    "confidence": "verified",
+    "fetch_meta": {
+      "docs_status": 200,
+      "docs_fetched": true,
+      "body_length": 1624772,
+      "parse_signals": [
+        "Found auth: OAuth2",
+        "Found auth: token",
+        "Found auth: token",
+        "Found access model: self_serve_trial via /pricing/i",
+        "Found API surface: public_rest"
+      ],
+      "error": null
+    }
+  },
+  {
+    "name": "Aircall",
+    "category": "Communications and Messaging",
+    "one_liner": "API References",
+    "auth_methods": [
+      "OAuth2",
+      "API key",
+      "token",
+      "Basic"
+    ],
+    "access_model": "self_serve_trial",
+    "api_surface": "public_rest",
+    "api_breadth_note": "Found ~201+ documented endpoints",
+    "mcp_status": "none_found",
+    "buildability_verdict": "ready_today",
+    "main_blocker": "",
+    "evidence_url": "https://developer.aircall.io/api-references/",
+    "confidence": "verified",
+    "fetch_meta": {
+      "docs_status": 200,
+      "docs_fetched": true,
+      "body_length": 864874,
+      "parse_signals": [
+        "Found auth: OAuth2",
+        "Found auth: API key",
+        "Found auth: token",
+        "Found auth: Basic",
+        "Found auth: token",
+        "Found access model: self_serve_trial via /trial/i",
+        "Found API surface: public_rest",
+        "Found API surface: public_rest"
+      ],
+      "error": null
+    }
+  },
+  {
+    "name": "Vonage",
+    "category": "Communications and Messaging",
+    "one_liner": "Cloud communications APIs for voice, SMS, video, and verification",
+    "auth_methods": [
+      "API key",
+      "token"
+    ],
+    "access_model": "self_serve_free",
+    "api_surface": "public_rest",
+    "api_breadth_note": "REST APIs across Messages, Voice, Video, Verify, Number Insight — 50+ endpoints",
+    "mcp_status": "community_mcp_exists",
+    "buildability_verdict": "ready_today",
+    "main_blocker": "",
+    "evidence_url": "https://developer.vonage.com/en/api",
+    "confidence": "inferred",
+    "fetch_meta": {
+      "docs_status": 200,
+      "docs_fetched": false,
+      "body_length": 69210,
+      "parse_signals": [
+        "Found access model: self_serve_trial via /pricing/i",
+        "Fallback reason: Free trial credits with public API documentation"
+      ],
+      "error": "No API signals found in HTML"
+    }
+  },
+  {
+    "name": "Google Ads",
+    "category": "Marketing Ads Email and Social",
+    "one_liner": "Online advertising platform by Google",
+    "auth_methods": [
+      "OAuth2"
+    ],
+    "access_model": "self_serve_free",
+    "api_surface": "public_rest",
+    "api_breadth_note": "REST API v17 for campaigns, ad groups, ads, keywords, reports — extensive",
+    "mcp_status": "none_found",
+    "buildability_verdict": "ready_today",
+    "main_blocker": "",
+    "evidence_url": "https://developers.google.com/google-ads/api/docs/get-started/introduction?hl=de",
+    "confidence": "inferred",
+    "fetch_meta": {
+      "docs_status": 200,
+      "docs_fetched": false,
+      "body_length": 180035,
+      "parse_signals": [
+        "Found auth: OAuth2",
+        "Fallback reason: Free API access with developer token approval"
+      ],
+      "error": "No API signals found in HTML"
+    }
+  },
+  {
+    "name": "Meta Ads",
+    "category": "Marketing Ads Email and Social",
+    "one_liner": "A tool in the Marketing Ads Email and Social category.",
+    "auth_methods": [
+      "token"
+    ],
+    "access_model": "self_serve_trial",
+    "api_surface": "public_rest",
+    "api_breadth_note": "",
+    "mcp_status": "none_found",
+    "buildability_verdict": "ready_today",
+    "main_blocker": "",
+    "evidence_url": "https://developers.facebook.com/documentation/ads-commerce/marketing-api/overview",
+    "confidence": "verified",
+    "fetch_meta": {
+      "docs_status": 200,
+      "docs_fetched": true,
+      "body_length": 2546647,
+      "parse_signals": [
+        "Found auth: token",
+        "Found access model: self_serve_trial via /pricing/i",
+        "Found API surface: public_rest"
+      ],
+      "error": null
+    }
+  },
+  {
+    "name": "LinkedIn Ads",
+    "category": "Marketing Ads Email and Social",
+    "one_liner": "B2B advertising platform on LinkedIn",
+    "auth_methods": [
+      "OAuth2"
+    ],
+    "access_model": "self_serve_free",
+    "api_surface": "public_rest",
+    "api_breadth_note": "Marketing API for campaigns, creatives, audiences, analytics, conversions",
+    "mcp_status": "none_found",
+    "buildability_verdict": "ready_today",
+    "main_blocker": "",
+    "evidence_url": "https://learn.microsoft.com/en-us/linkedin/marketing/?view=li-lms-2026-06",
+    "confidence": "inferred",
+    "fetch_meta": {
+      "docs_status": 200,
+      "docs_fetched": false,
+      "body_length": 63344,
+      "parse_signals": [
+        "Fallback reason: Free API access with LinkedIn developer application"
+      ],
+      "error": "No API signals found in HTML"
+    }
+  },
+  {
+    "name": "GoHighLevel",
+    "category": "Marketing Ads Email and Social",
+    "one_liner": "All-in-one marketing and CRM platform for agencies",
+    "auth_methods": [
+      "OAuth2",
+      "API key"
+    ],
+    "access_model": "self_serve_trial",
+    "api_surface": "public_rest",
+    "api_breadth_note": "REST API for contacts, opportunities, calendars, conversations, locations",
+    "mcp_status": "community_mcp_exists",
+    "buildability_verdict": "ready_today",
+    "main_blocker": "",
+    "evidence_url": "https://highlevel.stoplight.io/docs/integrations/",
+    "confidence": "inferred",
+    "fetch_meta": {
+      "docs_status": 200,
+      "docs_fetched": false,
+      "body_length": 436178,
+      "parse_signals": [
+        "Fallback reason: Developer documentation on Stoplight"
+      ],
+      "error": "No API signals found in HTML"
+    }
+  },
+  {
+    "name": "Mailchimp",
+    "category": "Marketing Ads Email and Social",
+    "one_liner": "API reference for Mailchimp’s Marketing API.",
+    "auth_methods": [
+      "other/none-documented"
+    ],
+    "access_model": "self_serve_free",
+    "api_surface": "public_rest",
+    "api_breadth_note": "",
+    "mcp_status": "community_mcp_exists",
+    "buildability_verdict": "ready_today",
+    "main_blocker": "",
+    "evidence_url": "https://mailchimp.com/developer/marketing/api/",
+    "confidence": "verified",
+    "fetch_meta": {
+      "docs_status": 200,
+      "docs_fetched": true,
+      "body_length": 731302,
+      "parse_signals": [
+        "Found API surface: public_rest"
+      ],
+      "error": null
+    }
+  },
+  {
+    "name": "Klaviyo",
+    "category": "Marketing Ads Email and Social",
+    "one_liner": "📘 Jumpstart your Klaviyo API journey with our YouTube tutorials.: Dive into Klaviyo's API tutorial playlist on YouTube , where we provide walkthrough...",
+    "auth_methods": [
+      "OAuth2",
+      "API key"
+    ],
+    "access_model": "self_serve_free",
+    "api_surface": "public_rest",
+    "api_breadth_note": "Found ~10+ documented endpoints",
+    "mcp_status": "none_found",
+    "buildability_verdict": "ready_today",
+    "main_blocker": "",
+    "evidence_url": "https://developers.klaviyo.com/en/reference/api_overview",
+    "confidence": "verified",
+    "fetch_meta": {
+      "docs_status": 200,
+      "docs_fetched": true,
+      "body_length": 1836309,
+      "parse_signals": [
+        "Found auth: OAuth2",
+        "Found auth: API key",
+        "Found API surface: public_rest",
+        "Found API surface: public_rest"
+      ],
+      "error": null
+    }
+  },
+  {
+    "name": "systeme.io",
+    "category": "Marketing Ads Email and Social",
+    "one_liner": "All-in-one online business platform for funnels, email, courses",
+    "auth_methods": [
+      "API key"
+    ],
+    "access_model": "self_serve_free",
+    "api_surface": "public_rest",
+    "api_breadth_note": "REST API for contacts, tags, funnels — limited endpoints",
+    "mcp_status": "none_found",
+    "buildability_verdict": "ready_today",
+    "main_blocker": "",
+    "evidence_url": "https://developer.systeme.io/reference/api-introduction",
+    "confidence": "inferred",
+    "fetch_meta": {
+      "docs_status": 404,
+      "docs_fetched": false,
+      "body_length": 0,
+      "parse_signals": [
+        "Fallback reason: Free tier with basic API documentation"
+      ],
+      "error": "HTTP Status 404"
+    }
+  },
+  {
+    "name": "Pinterest",
+    "category": "Marketing Ads Email and Social",
+    "one_liner": "A tool in the Marketing Ads Email and Social category.",
+    "auth_methods": [
+      "OAuth2",
+      "token"
+    ],
+    "access_model": "self_serve_trial",
+    "api_surface": "public_rest",
+    "api_breadth_note": "",
+    "mcp_status": "community_mcp_exists",
+    "buildability_verdict": "ready_today",
+    "main_blocker": "",
+    "evidence_url": "https://developers.pinterest.com/docs/getting-started/connect-app/",
+    "confidence": "verified",
+    "fetch_meta": {
+      "docs_status": 200,
+      "docs_fetched": true,
+      "body_length": 635509,
+      "parse_signals": [
+        "Found auth: OAuth2",
+        "Found auth: token",
+        "Found access model: self_serve_trial via /trial/i",
+        "Found API surface: public_rest",
+        "Found API surface: public_rest"
+      ],
+      "error": null
+    }
+  },
+  {
+    "name": "Threads/Meta",
+    "category": "Marketing Ads Email and Social",
+    "one_liner": "A tool in the Marketing Ads Email and Social category.",
+    "auth_methods": [
+      "token"
+    ],
+    "access_model": "self_serve_free",
+    "api_surface": "public_rest",
+    "api_breadth_note": "",
+    "mcp_status": "none_found",
+    "buildability_verdict": "ready_today",
+    "main_blocker": "",
+    "evidence_url": "https://developers.facebook.com/documentation/threads",
+    "confidence": "verified",
+    "fetch_meta": {
+      "docs_status": 200,
+      "docs_fetched": true,
+      "body_length": 1026254,
+      "parse_signals": [
+        "Found auth: token",
+        "Found API surface: public_rest"
+      ],
+      "error": null
+    }
+  },
+  {
+    "name": "SendGrid",
+    "category": "Marketing Ads Email and Social",
+    "one_liner": "The SendGrid API reference provides detailed descriptions and code samples for every Twilio SendGrid API.",
+    "auth_methods": [
+      "API key"
+    ],
+    "access_model": "self_serve_free",
+    "api_surface": "public_rest",
+    "api_breadth_note": "",
+    "mcp_status": "none_found",
+    "buildability_verdict": "ready_today",
+    "main_blocker": "",
+    "evidence_url": "https://www.twilio.com/docs/sendgrid/api-reference",
+    "confidence": "verified",
+    "fetch_meta": {
+      "docs_status": 200,
+      "docs_fetched": true,
+      "body_length": 460002,
+      "parse_signals": [
+        "Found auth: API key",
+        "Found API surface: public_rest",
+        "Found API surface: public_rest"
+      ],
+      "error": null
+    }
+  },
+  {
+    "name": "Shopify",
+    "category": "Ecommerce",
+    "one_liner": "Explore Shopify's APIs, references, and developer tools. Find the right resources for building apps, storefronts, themes, and integrations.",
+    "auth_methods": [
+      "other/none-documented"
+    ],
+    "access_model": "self_serve_free",
+    "api_surface": "both",
+    "api_breadth_note": "",
+    "mcp_status": "community_mcp_exists",
+    "buildability_verdict": "ready_today",
+    "main_blocker": "",
+    "evidence_url": "https://shopify.dev/docs/api",
+    "confidence": "verified",
+    "fetch_meta": {
+      "docs_status": 200,
+      "docs_fetched": true,
+      "body_length": 355404,
+      "parse_signals": [
+        "Found API surface: public_graphql",
+        "Found API surface: public_rest"
+      ],
+      "error": null
+    }
+  },
+  {
+    "name": "WooCommerce",
+    "category": "Ecommerce",
+    "one_liner": "A tool in the Ecommerce category.",
+    "auth_methods": [
+      "API key"
+    ],
+    "access_model": "self_serve_trial",
+    "api_surface": "public_rest",
+    "api_breadth_note": "",
+    "mcp_status": "community_mcp_exists",
+    "buildability_verdict": "ready_today",
+    "main_blocker": "",
+    "evidence_url": "https://woocommerce.com/document/woocommerce-rest-api/",
+    "confidence": "verified",
+    "fetch_meta": {
+      "docs_status": 200,
+      "docs_fetched": true,
+      "body_length": 224342,
+      "parse_signals": [
+        "Found auth: API key",
+        "Found access model: self_serve_trial via /pricing/i",
+        "Found API surface: public_rest",
+        "Found API surface: public_rest"
+      ],
+      "error": null
+    }
+  },
+  {
+    "name": "BigCommerce",
+    "category": "Ecommerce",
+    "one_liner": "A tool in the Ecommerce category.",
+    "auth_methods": [
+      "token"
+    ],
+    "access_model": "self_serve_trial",
+    "api_surface": "public_graphql",
+    "api_breadth_note": "",
+    "mcp_status": "none_found",
+    "buildability_verdict": "ready_today",
+    "main_blocker": "",
+    "evidence_url": "https://docs.bigcommerce.com/developer/api-reference/rest/admin/management/abandoned-carts",
+    "confidence": "verified",
+    "fetch_meta": {
+      "docs_status": 200,
+      "docs_fetched": true,
+      "body_length": 2225096,
+      "parse_signals": [
+        "Found auth: token",
+        "Found auth: token",
+        "Found access model: self_serve_trial via /pricing/i",
+        "Found API surface: public_graphql"
+      ],
+      "error": null
+    }
+  },
+  {
+    "name": "Salesforce Commerce Cloud",
+    "category": "Ecommerce",
+    "one_liner": "Enterprise ecommerce platform (formerly Demandware)",
+    "auth_methods": [
+      "OAuth2"
+    ],
+    "access_model": "paid_plan_required",
+    "api_surface": "public_rest",
+    "api_breadth_note": "SCAPI + OCAPI REST APIs for products, orders, baskets, customers, promotions",
+    "mcp_status": "none_found",
+    "buildability_verdict": "ready_today",
+    "main_blocker": "",
+    "evidence_url": "https://developer.salesforce.com/docs/commerce/commerce-api/overview",
+    "confidence": "inferred",
+    "fetch_meta": {
+      "docs_status": 200,
+      "docs_fetched": false,
+      "body_length": 19456,
+      "parse_signals": [
+        "Fallback reason: Enterprise platform, requires Salesforce account"
+      ],
+      "error": "No API signals found in HTML"
+    }
+  },
+  {
+    "name": "Magento/Adobe Commerce",
+    "category": "Ecommerce",
+    "one_liner": "Overview of the Adobe Commerce and Magento Open Source REST API documentation.",
+    "auth_methods": [
+      "OAuth2",
+      "token"
+    ],
+    "access_model": "self_serve_free",
+    "api_surface": "both",
+    "api_breadth_note": "",
+    "mcp_status": "none_found",
+    "buildability_verdict": "ready_today",
+    "main_blocker": "",
+    "evidence_url": "https://developer.adobe.com/commerce/webapi/rest/",
+    "confidence": "verified",
+    "fetch_meta": {
+      "docs_status": 200,
+      "docs_fetched": true,
+      "body_length": 8288,
+      "parse_signals": [
+        "Found auth: OAuth2",
+        "Found auth: token",
+        "Found auth: token",
+        "Found API surface: public_graphql",
+        "Found API surface: public_rest",
+        "Found API surface: public_rest"
+      ],
+      "error": null
+    }
+  },
+  {
+    "name": "Squarespace",
+    "category": "Ecommerce",
+    "one_liner": "With Squarespace Commerce APIs, you can build applications to manage the commerce features of a Squarespace merchant site.",
+    "auth_methods": [
+      "OAuth2"
+    ],
+    "access_model": "self_serve_free",
+    "api_surface": "public_rest",
+    "api_breadth_note": "",
+    "mcp_status": "none_found",
+    "buildability_verdict": "ready_today",
+    "main_blocker": "",
+    "evidence_url": "https://developers.squarespace.com/commerce-apis/overview",
+    "confidence": "verified",
+    "fetch_meta": {
+      "docs_status": 200,
+      "docs_fetched": true,
+      "body_length": 69545,
+      "parse_signals": [
+        "Found auth: OAuth2",
+        "Found API surface: public_rest"
+      ],
+      "error": null
+    }
+  },
+  {
+    "name": "Ecwid",
+    "category": "Ecommerce",
+    "one_liner": "A tool in the Ecommerce category.",
+    "auth_methods": [
+      "other/none-documented"
+    ],
+    "access_model": "self_serve_free",
+    "api_surface": "public_rest",
+    "api_breadth_note": "",
+    "mcp_status": "none_found",
+    "buildability_verdict": "ready_today",
+    "main_blocker": "",
+    "evidence_url": "https://docs.ecwid.com/",
+    "confidence": "verified",
+    "fetch_meta": {
+      "docs_status": 200,
+      "docs_fetched": true,
+      "body_length": 665803,
+      "parse_signals": [
+        "Found API surface: public_rest"
+      ],
+      "error": null
+    }
+  },
+  {
+    "name": "Gumroad",
+    "category": "Ecommerce",
+    "one_liner": "Platform for creators to sell digital products",
+    "auth_methods": [
+      "OAuth2",
+      "token"
+    ],
+    "access_model": "self_serve_free",
+    "api_surface": "public_rest",
+    "api_breadth_note": "REST API for products, sales, subscribers — limited endpoints",
+    "mcp_status": "none_found",
+    "buildability_verdict": "ready_today",
+    "main_blocker": "",
+    "evidence_url": "https://gumroad.com/api",
+    "confidence": "inferred",
+    "fetch_meta": {
+      "docs_status": 200,
+      "docs_fetched": false,
+      "body_length": 10884,
+      "parse_signals": [
+        "Fallback reason: Free to use with public API documentation"
+      ],
+      "error": "No API signals found in HTML"
+    }
+  },
+  {
+    "name": "Amazon Selling Partner",
+    "category": "Ecommerce",
+    "one_liner": "Information about how to use the SP-API documentation site, and quick links for SP-API content.",
+    "auth_methods": [
+      "API key"
+    ],
+    "access_model": "self_serve_trial",
+    "api_surface": "both",
+    "api_breadth_note": "",
+    "mcp_status": "none_found",
+    "buildability_verdict": "ready_today",
+    "main_blocker": "",
+    "evidence_url": "https://developer-docs.amazon/sp-api/docs/welcome",
+    "confidence": "verified",
+    "fetch_meta": {
+      "docs_status": 200,
+      "docs_fetched": true,
+      "body_length": 1616564,
+      "parse_signals": [
+        "Found auth: API key",
+        "Found access model: self_serve_trial via /pricing/i",
+        "Found API surface: public_graphql",
+        "Found API surface: public_rest",
+        "Found API surface: public_rest",
+        "Found API surface: public_rest"
+      ],
+      "error": null
+    }
+  },
+  {
+    "name": "fanbasis",
+    "category": "Ecommerce",
+    "one_liner": "Fan engagement and membership platform",
+    "auth_methods": [
+      "other/none-documented"
+    ],
+    "access_model": "partner_gated_contact_sales",
+    "api_surface": "none_found",
+    "api_breadth_note": "No public API documentation found",
+    "mcp_status": "none_found",
+    "buildability_verdict": "blocked",
+    "main_blocker": "No public API surface found.",
+    "evidence_url": "https://www.fanbasis.com/",
+    "confidence": "inferred",
+    "fetch_meta": {
+      "docs_status": 200,
+      "docs_fetched": false,
+      "body_length": 242312,
+      "parse_signals": [
+        "Found access model: self_serve_trial via /trial/i",
+        "Fallback reason: Niche platform with no documented public API"
+      ],
+      "error": "No API signals found in HTML"
+    }
+  },
+  {
+    "name": "DataForSEO",
+    "category": "Data SEO and Scraping",
+    "one_liner": "A tool in the Data SEO and Scraping category.",
+    "auth_methods": [
+      "other/none-documented"
+    ],
+    "access_model": "self_serve_trial",
+    "api_surface": "public_rest",
+    "api_breadth_note": "",
+    "mcp_status": "none_found",
+    "buildability_verdict": "ready_today",
+    "main_blocker": "",
+    "evidence_url": "https://docs.dataforseo.com/v3/",
+    "confidence": "verified",
+    "fetch_meta": {
+      "docs_status": 200,
+      "docs_fetched": true,
+      "body_length": 286190,
+      "parse_signals": [
+        "Found access model: self_serve_trial via /trial/i",
+        "Found API surface: public_rest",
+        "Found API surface: public_rest"
+      ],
+      "error": null
+    }
+  },
+  {
+    "name": "SE Ranking",
+    "category": "Data SEO and Scraping",
+    "one_liner": "Automate reporting, run bulk SEO and GEO research, and integrate SE Ranking data into your dashboards and apps — or query it from any AI assistant via...",
+    "auth_methods": [
+      "API key"
+    ],
+    "access_model": "self_serve_trial",
+    "api_surface": "public_rest",
+    "api_breadth_note": "",
+    "mcp_status": "none_found",
+    "buildability_verdict": "ready_today",
+    "main_blocker": "",
+    "evidence_url": "https://seranking.com/api.html",
+    "confidence": "verified",
+    "fetch_meta": {
+      "docs_status": 200,
+      "docs_fetched": true,
+      "body_length": 636641,
+      "parse_signals": [
+        "Found auth: API key",
+        "Found access model: self_serve_trial via /trial/i",
+        "Found API surface: public_rest",
+        "Found API surface: public_rest"
+      ],
+      "error": null
+    }
+  },
+  {
+    "name": "Ahrefs",
+    "category": "Data SEO and Scraping",
+    "one_liner": "Access Ahrefs marketing and search data through our APIs and developer tools to build custom integrations and workflows.",
+    "auth_methods": [
+      "OAuth2",
+      "API key"
+    ],
+    "access_model": "paid_plan_required",
+    "api_surface": "public_rest",
+    "api_breadth_note": "",
+    "mcp_status": "none_found",
+    "buildability_verdict": "ready_today",
+    "main_blocker": "",
+    "evidence_url": "https://docs.ahrefs.com/",
+    "confidence": "verified",
+    "fetch_meta": {
+      "docs_status": 200,
+      "docs_fetched": true,
+      "body_length": 140640,
+      "parse_signals": [
+        "Found auth: OAuth2",
+        "Found auth: API key",
+        "Found access model: paid_plan_required via /enterprise plan/i",
+        "Found API surface: public_rest",
+        "Found API surface: public_rest"
+      ],
+      "error": null
+    }
+  },
+  {
+    "name": "MrScraper",
+    "category": "Data SEO and Scraping",
+    "one_liner": "Web scraping API and platform",
+    "auth_methods": [
+      "API key"
+    ],
+    "access_model": "self_serve_free",
+    "api_surface": "public_rest",
+    "api_breadth_note": "REST API for scraping jobs, results, and scheduling",
+    "mcp_status": "none_found",
+    "buildability_verdict": "ready_today",
+    "main_blocker": "",
+    "evidence_url": "https://docs.mrscraper.com/docs/getting-started/overview",
+    "confidence": "inferred",
+    "fetch_meta": {
+      "docs_status": 200,
+      "docs_fetched": false,
+      "body_length": 241230,
+      "parse_signals": [
+        "Found access model: self_serve_trial via /pricing/i",
+        "Fallback reason: Free tier with API documentation"
+      ],
+      "error": "No API signals found in HTML"
+    }
+  },
+  {
+    "name": "Apify",
+    "category": "Data SEO and Scraping",
+    "one_liner": "The Apify API (version 2) provides programmatic access to the [Apify",
+    "auth_methods": [
+      "API key",
+      "token"
+    ],
+    "access_model": "self_serve_free",
+    "api_surface": "public_rest",
+    "api_breadth_note": "",
+    "mcp_status": "community_mcp_exists",
+    "buildability_verdict": "ready_today",
+    "main_blocker": "",
+    "evidence_url": "https://docs.apify.com/api/v2",
+    "confidence": "verified",
+    "fetch_meta": {
+      "docs_status": 200,
+      "docs_fetched": true,
+      "body_length": 187625,
+      "parse_signals": [
+        "Found auth: API key",
+        "Found auth: token",
+        "Found API surface: public_rest",
+        "Found API surface: public_rest"
+      ],
+      "error": null
+    }
+  },
+  {
+    "name": "Firecrawl",
+    "category": "Data SEO and Scraping",
+    "one_liner": "Search the web, scrape any page, and interact with it — all through one API.",
+    "auth_methods": [
+      "API key",
+      "token"
+    ],
+    "access_model": "self_serve_free",
+    "api_surface": "public_rest",
+    "api_breadth_note": "",
+    "mcp_status": "community_mcp_exists",
+    "buildability_verdict": "ready_today",
+    "main_blocker": "",
+    "evidence_url": "https://docs.firecrawl.dev/introduction",
+    "confidence": "verified",
+    "fetch_meta": {
+      "docs_status": 200,
+      "docs_fetched": true,
+      "body_length": 1346670,
+      "parse_signals": [
+        "Found auth: API key",
+        "Found auth: token",
+        "Found API surface: public_rest"
+      ],
+      "error": null
+    }
+  },
+  {
+    "name": "Bright Data",
+    "category": "Data SEO and Scraping",
+    "one_liner": "Web data platform with proxy networks and scraping APIs",
+    "auth_methods": [
+      "API key",
+      "Basic"
+    ],
+    "access_model": "self_serve_trial",
+    "api_surface": "public_rest",
+    "api_breadth_note": "REST API for Web Scraper API, SERP API, proxy management, datasets",
+    "mcp_status": "community_mcp_exists",
+    "buildability_verdict": "ready_today",
+    "main_blocker": "",
+    "evidence_url": "https://docs.brightdata.com/scraping-automation/web-scraper-api/overview",
+    "confidence": "inferred",
+    "fetch_meta": {
+      "docs_status": 404,
+      "docs_fetched": false,
+      "body_length": 0,
+      "parse_signals": [
+        "Fallback reason: Trial available with API documentation"
+      ],
+      "error": "HTTP Status 404"
+    }
+  },
+  {
+    "name": "Sherlock",
+    "category": "Data SEO and Scraping",
+    "one_liner": "Open-source tool to find social media accounts by username",
+    "auth_methods": [
+      "other/none-documented"
+    ],
+    "access_model": "self_serve_free",
+    "api_surface": "none_found",
+    "api_breadth_note": "CLI tool, no REST/GraphQL API — Python library with CLI interface",
+    "mcp_status": "none_found",
+    "buildability_verdict": "blocked",
+    "main_blocker": "No public API surface found.",
+    "evidence_url": "https://github.com/sherlock-project/sherlock",
+    "confidence": "inferred",
+    "fetch_meta": {
+      "docs_status": 200,
+      "docs_fetched": false,
+      "body_length": 323131,
+      "parse_signals": [
+        "Found access model: self_serve_trial via /pricing/i",
+        "Fallback reason: Open-source CLI tool on GitHub, not an API service"
+      ],
+      "error": "No API signals found in HTML"
+    }
+  },
+  {
+    "name": "Waterfall.io",
+    "category": "Data SEO and Scraping",
+    "one_liner": "Data enrichment and lead generation platform",
+    "auth_methods": [
+      "API key"
+    ],
+    "access_model": "paid_plan_required",
+    "api_surface": "partial/undocumented",
+    "api_breadth_note": "Limited public API documentation, primarily a SaaS platform",
+    "mcp_status": "none_found",
+    "buildability_verdict": "possible_with_workaround",
+    "main_blocker": "API is undocumented or limited.",
+    "evidence_url": "https://www.waterfall.io/",
+    "confidence": "inferred",
+    "fetch_meta": {
+      "docs_status": 200,
+      "docs_fetched": false,
+      "body_length": 143211,
+      "parse_signals": [
+        "Found access model: self_serve_trial via /pricing/i",
+        "Fallback reason: Limited public API information available"
+      ],
+      "error": "No API signals found in HTML"
+    }
+  },
+  {
+    "name": "Clay",
+    "category": "Data SEO and Scraping",
+    "one_liner": "Data enrichment and outbound sales automation platform",
+    "auth_methods": [
+      "API key"
+    ],
+    "access_model": "self_serve_trial",
+    "api_surface": "partial/undocumented",
+    "api_breadth_note": "API access for tables, enrichments — limited public documentation",
+    "mcp_status": "none_found",
+    "buildability_verdict": "possible_with_workaround",
+    "main_blocker": "API is undocumented or limited.",
+    "evidence_url": "https://university.clay.com/",
+    "confidence": "inferred",
+    "fetch_meta": {
+      "docs_status": 200,
+      "docs_fetched": false,
+      "body_length": 210081,
+      "parse_signals": [
+        "Found access model: self_serve_trial via /pricing/i",
+        "Fallback reason: Primarily UI-driven with limited public API docs"
+      ],
+      "error": "No API signals found in HTML"
+    }
+  },
+  {
+    "name": "GitHub",
+    "category": "Developer Infra and Data platforms",
+    "one_liner": "Create integrations, retrieve data, and automate your workflows with the GitHub REST API.",
+    "auth_methods": [
+      "OAuth2",
+      "token"
+    ],
+    "access_model": "self_serve_trial",
+    "api_surface": "public_rest",
+    "api_breadth_note": "",
+    "mcp_status": "official_mcp_exists",
+    "buildability_verdict": "ready_today",
+    "main_blocker": "",
+    "evidence_url": "https://docs.github.com/en/rest",
+    "confidence": "verified",
+    "fetch_meta": {
+      "docs_status": 200,
+      "docs_fetched": true,
+      "body_length": 388610,
+      "parse_signals": [
+        "Found auth: OAuth2",
+        "Found auth: token",
+        "Found auth: token",
+        "Found access model: self_serve_trial via /pricing/i",
+        "Found API surface: public_rest",
+        "Found API surface: public_rest",
+        "Found API surface: public_rest"
+      ],
+      "error": null
+    }
+  },
+  {
+    "name": "Vercel",
+    "category": "Developer Infra and Data platforms",
+    "one_liner": "Interact programmatically with your Vercel account using the SDK or direct HTTP requests.",
+    "auth_methods": [
+      "token"
+    ],
+    "access_model": "self_serve_trial",
+    "api_surface": "public_rest",
+    "api_breadth_note": "",
+    "mcp_status": "community_mcp_exists",
+    "buildability_verdict": "ready_today",
+    "main_blocker": "",
+    "evidence_url": "https://vercel.com/docs/rest-api",
+    "confidence": "verified",
+    "fetch_meta": {
+      "docs_status": 200,
+      "docs_fetched": true,
+      "body_length": 788428,
+      "parse_signals": [
+        "Found auth: token",
+        "Found auth: token",
+        "Found access model: self_serve_trial via /pricing/i",
+        "Found API surface: public_rest",
+        "Found API surface: public_rest"
+      ],
+      "error": null
+    }
+  },
+  {
+    "name": "Netlify",
+    "category": "Developer Infra and Data platforms",
+    "one_liner": "Use our REST API to interact with our platform. Learn the basics for using the API, instructions for deploying sites, and notes on commonly used endpo...",
+    "auth_methods": [
+      "OAuth2",
+      "token"
+    ],
+    "access_model": "self_serve_free",
+    "api_surface": "public_rest",
+    "api_breadth_note": "Found ~48+ documented endpoints",
+    "mcp_status": "community_mcp_exists",
+    "buildability_verdict": "ready_today",
+    "main_blocker": "",
+    "evidence_url": "https://docs.netlify.com/api-and-cli-guides/api-guides/get-started-with-api/",
+    "confidence": "verified",
+    "fetch_meta": {
+      "docs_status": 200,
+      "docs_fetched": true,
+      "body_length": 253475,
+      "parse_signals": [
+        "Found auth: OAuth2",
+        "Found auth: token",
+        "Found auth: token",
+        "Found auth: token",
+        "Found API surface: public_rest",
+        "Found API surface: public_rest",
+        "Found API surface: public_rest"
+      ],
+      "error": null
+    }
+  },
+  {
+    "name": "Cloudflare",
+    "category": "Developer Infra and Data platforms",
+    "one_liner": "A tool in the Developer Infra and Data platforms category.",
+    "auth_methods": [
+      "OAuth2",
+      "token"
+    ],
+    "access_model": "self_serve_free",
+    "api_surface": "public_rest",
+    "api_breadth_note": "",
+    "mcp_status": "community_mcp_exists",
+    "buildability_verdict": "ready_today",
+    "main_blocker": "",
+    "evidence_url": "https://developers.cloudflare.com/api/",
+    "confidence": "verified",
+    "fetch_meta": {
+      "docs_status": 200,
+      "docs_fetched": true,
+      "body_length": 5572749,
+      "parse_signals": [
+        "Found auth: OAuth2",
+        "Found auth: token",
+        "Found API surface: public_rest",
+        "Found API surface: public_rest"
+      ],
+      "error": null
+    }
+  },
+  {
+    "name": "Supabase",
+    "category": "Developer Infra and Data platforms",
+    "one_liner": "Auto-generating data REST API.",
+    "auth_methods": [
+      "API key"
+    ],
+    "access_model": "self_serve_free",
+    "api_surface": "public_rest",
+    "api_breadth_note": "",
+    "mcp_status": "community_mcp_exists",
+    "buildability_verdict": "ready_today",
+    "main_blocker": "",
+    "evidence_url": "https://supabase.com/docs/guides/api",
+    "confidence": "verified",
+    "fetch_meta": {
+      "docs_status": 200,
+      "docs_fetched": true,
+      "body_length": 132511,
+      "parse_signals": [
+        "Found auth: API key",
+        "Found API surface: public_rest"
+      ],
+      "error": null
+    }
+  },
+  {
+    "name": "Neo4j",
+    "category": "Developer Infra and Data platforms",
+    "one_liner": "The Neo4j HTTP API allows to execute a series of Cypher statements against a Neo4j server through HTTP requests.",
+    "auth_methods": [
+      "other/none-documented"
+    ],
+    "access_model": "paid_plan_required",
+    "api_surface": "both",
+    "api_breadth_note": "",
+    "mcp_status": "community_mcp_exists",
+    "buildability_verdict": "ready_today",
+    "main_blocker": "",
+    "evidence_url": "https://neo4j.com/docs/http-api/current/",
+    "confidence": "verified",
+    "fetch_meta": {
+      "docs_status": 200,
+      "docs_fetched": true,
+      "body_length": 41680,
+      "parse_signals": [
+        "Found access model: paid_plan_required via /paid plan/i",
+        "Found API surface: public_graphql",
+        "Found API surface: public_rest"
+      ],
+      "error": null
+    }
+  },
+  {
+    "name": "Snowflake",
+    "category": "Developer Infra and Data platforms",
+    "one_liner": "A tool in the Developer Infra and Data platforms category.",
+    "auth_methods": [
+      "OAuth2",
+      "token"
+    ],
+    "access_model": "self_serve_free",
+    "api_surface": "public_rest",
+    "api_breadth_note": "Found ~10+ documented endpoints",
+    "mcp_status": "community_mcp_exists",
+    "buildability_verdict": "ready_today",
+    "main_blocker": "",
+    "evidence_url": "https://docs.snowflake.com/en/developer-guide/sql-api/reference",
+    "confidence": "verified",
+    "fetch_meta": {
+      "docs_status": 200,
+      "docs_fetched": true,
+      "body_length": 632075,
+      "parse_signals": [
+        "Found auth: OAuth2",
+        "Found auth: token",
+        "Found auth: token",
+        "Found auth: token",
+        "Found API surface: public_rest",
+        "Found API surface: public_rest"
+      ],
+      "error": null
+    }
+  },
+  {
+    "name": "MongoDB Atlas",
+    "category": "Developer Infra and Data platforms",
+    "one_liner": "Use APIs and the Atlas CLI to programmatically access your deployments and apps.",
+    "auth_methods": [
+      "other/none-documented"
+    ],
+    "access_model": "self_serve_trial",
+    "api_surface": "both",
+    "api_breadth_note": "",
+    "mcp_status": "none_found",
+    "buildability_verdict": "ready_today",
+    "main_blocker": "",
+    "evidence_url": "https://www.mongodb.com/docs/atlas/api/",
+    "confidence": "verified",
+    "fetch_meta": {
+      "docs_status": 200,
+      "docs_fetched": true,
+      "body_length": 1575503,
+      "parse_signals": [
+        "Found access model: self_serve_trial via /pricing/i",
+        "Found API surface: public_graphql",
+        "Found API surface: public_rest",
+        "Found API surface: public_rest"
+      ],
+      "error": null
+    }
+  },
+  {
+    "name": "Datadog",
+    "category": "Developer Infra and Data platforms",
+    "one_liner": "Datadog, the leading service for cloud-scale monitoring.",
+    "auth_methods": [
+      "OAuth2",
+      "API key",
+      "token"
+    ],
+    "access_model": "self_serve_trial",
+    "api_surface": "public_rest",
+    "api_breadth_note": "",
+    "mcp_status": "community_mcp_exists",
+    "buildability_verdict": "ready_today",
+    "main_blocker": "",
+    "evidence_url": "https://docs.datadoghq.com/api/latest/",
+    "confidence": "verified",
+    "fetch_meta": {
+      "docs_status": 200,
+      "docs_fetched": true,
+      "body_length": 1007268,
+      "parse_signals": [
+        "Found auth: OAuth2",
+        "Found auth: API key",
+        "Found auth: token",
+        "Found auth: token",
+        "Found access model: self_serve_trial via /trial/i",
+        "Found API surface: public_rest",
+        "Found API surface: public_rest"
+      ],
+      "error": null
+    }
+  },
+  {
+    "name": "Sentry",
+    "category": "Developer Infra and Data platforms",
+    "one_liner": "A tool in the Developer Infra and Data platforms category.",
+    "auth_methods": [
+      "other/none-documented"
+    ],
+    "access_model": "self_serve_free",
+    "api_surface": "public_rest",
+    "api_breadth_note": "",
+    "mcp_status": "official_mcp_exists",
+    "buildability_verdict": "ready_today",
+    "main_blocker": "",
+    "evidence_url": "https://docs.sentry.io/api/",
+    "confidence": "verified",
+    "fetch_meta": {
+      "docs_status": 200,
+      "docs_fetched": true,
+      "body_length": 282925,
+      "parse_signals": [
+        "Found API surface: public_rest"
+      ],
+      "error": null
+    }
+  },
+  {
+    "name": "Notion",
+    "category": "Productivity and Project Management",
+    "one_liner": "Learn the conventions, authentication, and pagination patterns used across the Notion API.",
+    "auth_methods": [
+      "OAuth2",
+      "token"
+    ],
+    "access_model": "self_serve_free",
+    "api_surface": "public_rest",
+    "api_breadth_note": "",
+    "mcp_status": "community_mcp_exists",
+    "buildability_verdict": "ready_today",
+    "main_blocker": "",
+    "evidence_url": "https://developers.notion.com/reference/intro",
+    "confidence": "verified",
+    "fetch_meta": {
+      "docs_status": 200,
+      "docs_fetched": true,
+      "body_length": 492746,
+      "parse_signals": [
+        "Found auth: OAuth2",
+        "Found auth: token",
+        "Found auth: token",
+        "Found auth: token",
+        "Found API surface: public_rest"
+      ],
+      "error": null
+    }
+  },
+  {
+    "name": "Airtable",
+    "category": "Productivity and Project Management",
+    "one_liner": "Spreadsheet-database hybrid for teams",
+    "auth_methods": [
+      "OAuth2",
+      "token",
+      "API key"
+    ],
+    "access_model": "self_serve_free",
+    "api_surface": "public_rest",
+    "api_breadth_note": "REST API for bases, tables, records, fields, views, webhooks",
+    "mcp_status": "community_mcp_exists",
+    "buildability_verdict": "ready_today",
+    "main_blocker": "",
+    "evidence_url": "https://airtable.com/developers/web/api/introduction",
+    "confidence": "inferred",
+    "fetch_meta": {
+      "docs_status": 200,
+      "docs_fetched": false,
+      "body_length": 610548,
+      "parse_signals": [
+        "Fallback reason: Free tier with developer documentation"
+      ],
+      "error": "No API signals found in HTML"
+    }
+  },
+  {
+    "name": "Linear",
+    "category": "Productivity and Project Management",
+    "one_liner": "Learn about building apps and integrations for Linear using the GraphQL API and TypeScript SDK.",
+    "auth_methods": [
+      "OAuth2",
+      "API key"
+    ],
+    "access_model": "self_serve_free",
+    "api_surface": "public_graphql",
+    "api_breadth_note": "",
+    "mcp_status": "community_mcp_exists",
+    "buildability_verdict": "ready_today",
+    "main_blocker": "",
+    "evidence_url": "https://linear.app/developers",
+    "confidence": "verified",
+    "fetch_meta": {
+      "docs_status": 200,
+      "docs_fetched": true,
+      "body_length": 1638754,
+      "parse_signals": [
+        "Found auth: OAuth2",
+        "Found auth: API key",
+        "Found API surface: public_graphql"
+      ],
+      "error": null
+    }
+  },
+  {
+    "name": "Jira",
+    "category": "Productivity and Project Management",
+    "one_liner": "A tool in the Productivity and Project Management category.",
+    "auth_methods": [
+      "OAuth2",
+      "Basic",
+      "token"
+    ],
+    "access_model": "self_serve_free",
+    "api_surface": "public_rest",
+    "api_breadth_note": "",
+    "mcp_status": "community_mcp_exists",
+    "buildability_verdict": "ready_today",
+    "main_blocker": "",
+    "evidence_url": "https://developer.atlassian.com/cloud/jira/platform/rest/v3/intro/",
+    "confidence": "verified",
+    "fetch_meta": {
+      "docs_status": 200,
+      "docs_fetched": true,
+      "body_length": 2916482,
+      "parse_signals": [
+        "Found auth: OAuth2",
+        "Found auth: Basic",
+        "Found auth: token",
+        "Found API surface: public_rest",
+        "Found API surface: public_rest"
+      ],
+      "error": null
+    }
+  },
+  {
+    "name": "Asana",
+    "category": "Productivity and Project Management",
+    "one_liner": "Learn the basics of Asana's developer platform",
+    "auth_methods": [
+      "OAuth2",
+      "token"
+    ],
+    "access_model": "self_serve_free",
+    "api_surface": "public_rest",
+    "api_breadth_note": "",
+    "mcp_status": "community_mcp_exists",
+    "buildability_verdict": "ready_today",
+    "main_blocker": "",
+    "evidence_url": "https://developers.asana.com/docs/overview",
+    "confidence": "verified",
+    "fetch_meta": {
+      "docs_status": 200,
+      "docs_fetched": true,
+      "body_length": 404242,
+      "parse_signals": [
+        "Found auth: OAuth2",
+        "Found auth: token",
+        "Found auth: token",
+        "Found API surface: public_rest",
+        "Found API surface: public_rest",
+        "Found API surface: public_rest"
+      ],
+      "error": null
+    }
+  },
+  {
+    "name": "Monday.com",
+    "category": "Productivity and Project Management",
+    "one_liner": "A tool in the Productivity and Project Management category.",
+    "auth_methods": [
+      "other/none-documented"
+    ],
+    "access_model": "self_serve_free",
+    "api_surface": "public_rest",
+    "api_breadth_note": "",
+    "mcp_status": "none_found",
+    "buildability_verdict": "ready_today",
+    "main_blocker": "",
+    "evidence_url": "https://developer.monday.com/api-reference/reference",
+    "confidence": "verified",
+    "fetch_meta": {
+      "docs_status": 200,
+      "docs_fetched": true,
+      "body_length": 1024471,
+      "parse_signals": [
+        "Found API surface: public_rest",
+        "Found API surface: public_rest"
+      ],
+      "error": null
+    }
+  },
+  {
+    "name": "ClickUp",
+    "category": "Productivity and Project Management",
+    "one_liner": "A tool in the Productivity and Project Management category.",
+    "auth_methods": [
+      "OAuth2"
+    ],
+    "access_model": "self_serve_free",
+    "api_surface": "public_rest",
+    "api_breadth_note": "",
+    "mcp_status": "community_mcp_exists",
+    "buildability_verdict": "ready_today",
+    "main_blocker": "",
+    "evidence_url": "https://developer.clickup.com/",
+    "confidence": "verified",
+    "fetch_meta": {
+      "docs_status": 200,
+      "docs_fetched": true,
+      "body_length": 328720,
+      "parse_signals": [
+        "Found auth: OAuth2",
+        "Found API surface: public_rest",
+        "Found API surface: public_rest"
+      ],
+      "error": null
+    }
+  },
+  {
+    "name": "Coda",
+    "category": "Productivity and Project Management",
+    "one_liner": "Superhuman Docs's REST API lets you extend Superhuman Docs even further through programmatic access to your Superhuman Docs docs.",
+    "auth_methods": [
+      "API key",
+      "token"
+    ],
+    "access_model": "self_serve_trial",
+    "api_surface": "public_rest",
+    "api_breadth_note": "",
+    "mcp_status": "community_mcp_exists",
+    "buildability_verdict": "ready_today",
+    "main_blocker": "",
+    "evidence_url": "https://docs.superhuman.com/developers/apis/v1",
+    "confidence": "verified",
+    "fetch_meta": {
+      "docs_status": 200,
+      "docs_fetched": true,
+      "body_length": 2565799,
+      "parse_signals": [
+        "Found auth: API key",
+        "Found auth: token",
+        "Found access model: self_serve_trial via /trial/i",
+        "Found API surface: public_rest",
+        "Found API surface: public_rest",
+        "Found API surface: public_rest",
+        "Found API surface: public_rest"
+      ],
+      "error": null
+    }
+  },
+  {
+    "name": "Smartsheet",
+    "category": "Productivity and Project Management",
+    "one_liner": "A tool in the Productivity and Project Management category.",
+    "auth_methods": [
+      "other/none-documented"
+    ],
+    "access_model": "self_serve_free",
+    "api_surface": "public_rest",
+    "api_breadth_note": "",
+    "mcp_status": "none_found",
+    "buildability_verdict": "ready_today",
+    "main_blocker": "",
+    "evidence_url": "https://smartsheet.redoc.ly/",
+    "confidence": "verified",
+    "fetch_meta": {
+      "docs_status": 200,
+      "docs_fetched": true,
+      "body_length": 26158,
+      "parse_signals": [
+        "Found API surface: public_rest",
+        "Found API surface: public_rest"
+      ],
+      "error": null
+    }
+  },
+  {
+    "name": "Harvest",
+    "category": "Productivity and Project Management",
+    "one_liner": "Time tracking and invoicing for teams",
+    "auth_methods": [
+      "OAuth2",
+      "token"
+    ],
+    "access_model": "self_serve_trial",
+    "api_surface": "public_rest",
+    "api_breadth_note": "REST API v2 for time entries, projects, clients, tasks, invoices, expenses, reports",
+    "mcp_status": "community_mcp_exists",
+    "buildability_verdict": "ready_today",
+    "main_blocker": "",
+    "evidence_url": "https://help.getharvest.com/api-v2/",
+    "confidence": "inferred",
+    "fetch_meta": {
+      "docs_status": 200,
+      "docs_fetched": false,
+      "body_length": 16585,
+      "parse_signals": [
+        "Fallback reason: Trial available with REST API v2 documentation"
+      ],
+      "error": "No API signals found in HTML"
+    }
+  },
+  {
+    "name": "Stripe",
+    "category": "Finance and Fintech",
+    "one_liner": "A tool in the Finance and Fintech category.",
+    "auth_methods": [
+      "OAuth2",
+      "API key"
+    ],
+    "access_model": "partner_gated_contact_sales",
+    "api_surface": "public_rest",
+    "api_breadth_note": "",
+    "mcp_status": "community_mcp_exists",
+    "buildability_verdict": "possible_with_workaround",
+    "main_blocker": "API access requires approval or partnership.",
+    "evidence_url": "https://docs.stripe.com/api",
+    "confidence": "verified",
+    "fetch_meta": {
+      "docs_status": 200,
+      "docs_fetched": true,
+      "body_length": 1205397,
+      "parse_signals": [
+        "Found auth: OAuth2",
+        "Found auth: API key",
+        "Found access model: partner_gated_contact_sales via /contact sales/i",
+        "Found API surface: public_rest"
+      ],
+      "error": null
+    }
+  },
+  {
+    "name": "Plaid",
+    "category": "Finance and Fintech",
+    "one_liner": "Comprehensive reference for integrating with Plaid API endpoints",
+    "auth_methods": [
+      "OAuth2",
+      "API key"
+    ],
+    "access_model": "self_serve_free",
+    "api_surface": "public_rest",
+    "api_breadth_note": "",
+    "mcp_status": "community_mcp_exists",
+    "buildability_verdict": "ready_today",
+    "main_blocker": "",
+    "evidence_url": "https://plaid.com/docs/api/",
+    "confidence": "verified",
+    "fetch_meta": {
+      "docs_status": 200,
+      "docs_fetched": true,
+      "body_length": 78610,
+      "parse_signals": [
+        "Found auth: OAuth2",
+        "Found auth: API key",
+        "Found API surface: public_rest",
+        "Found API surface: public_rest",
+        "Found API surface: public_rest"
+      ],
+      "error": null
+    }
+  },
+  {
+    "name": "Binance",
+    "category": "Finance and Fintech",
+    "one_liner": "Cryptocurrency exchange and trading platform",
+    "auth_methods": [
+      "API key"
+    ],
+    "access_model": "self_serve_free",
+    "api_surface": "public_rest",
+    "api_breadth_note": "REST + WebSocket APIs for spot, futures, margin trading, market data, wallet, staking",
+    "mcp_status": "community_mcp_exists",
+    "buildability_verdict": "ready_today",
+    "main_blocker": "",
+    "evidence_url": "https://binance-docs.github.io/apidocs/spot/en/",
+    "confidence": "inferred",
+    "fetch_meta": {
+      "docs_status": 200,
+      "docs_fetched": false,
+      "body_length": 355,
+      "parse_signals": [
+        "Fallback reason: Free API access with extensive documentation"
+      ],
+      "error": "No API signals found in HTML"
+    }
+  },
+  {
+    "name": "Paygent Connect",
+    "category": "Finance and Fintech",
+    "one_liner": "Payment gateway powered by NMI for integrated payments",
+    "auth_methods": [
+      "API key"
+    ],
+    "access_model": "partner_gated_contact_sales",
+    "api_surface": "public_rest",
+    "api_breadth_note": "REST API for transactions, recurring billing, customer vault — via NMI platform",
+    "mcp_status": "none_found",
+    "buildability_verdict": "possible_with_workaround",
+    "main_blocker": "API access requires approval or partnership.",
+    "evidence_url": "https://www.nmi.com/developers/sdks-apis/",
+    "confidence": "inferred",
+    "fetch_meta": {
+      "docs_status": 200,
+      "docs_fetched": false,
+      "body_length": 383245,
+      "parse_signals": [
+        "Fallback reason: Requires merchant account through sales/partner channel"
+      ],
+      "error": "No API signals found in HTML"
+    }
+  },
+  {
+    "name": "iPayX",
+    "category": "Finance and Fintech",
+    "one_liner": "AI-powered payment processing platform",
+    "auth_methods": [
+      "API key"
+    ],
+    "access_model": "self_serve_trial",
+    "api_surface": "partial/undocumented",
+    "api_breadth_note": "Limited public API documentation available",
+    "mcp_status": "none_found",
+    "buildability_verdict": "possible_with_workaround",
+    "main_blocker": "API is undocumented or limited.",
+    "evidence_url": "https://www.ipayx.ai/docs",
+    "confidence": "inferred",
+    "fetch_meta": {
+      "docs_status": 200,
+      "docs_fetched": false,
+      "body_length": 9054,
+      "parse_signals": [
+        "Fallback reason: Newer platform with limited public documentation"
+      ],
+      "error": "No API signals found in HTML"
+    }
+  },
+  {
+    "name": "QuickBooks",
+    "category": "Finance and Fintech",
+    "one_liner": "Small business accounting software by Intuit",
+    "auth_methods": [
+      "OAuth2"
+    ],
+    "access_model": "self_serve_free",
+    "api_surface": "public_rest",
+    "api_breadth_note": "REST API for invoices, payments, customers, vendors, accounts, reports, banking",
+    "mcp_status": "none_found",
+    "buildability_verdict": "ready_today",
+    "main_blocker": "",
+    "evidence_url": "https://developer.intuit.com/app/developer/qbo/docs/api/accounting/all-entities/account",
+    "confidence": "inferred",
+    "fetch_meta": {
+      "docs_status": 200,
+      "docs_fetched": false,
+      "body_length": 1200962,
+      "parse_signals": [
+        "Fallback reason: Free sandbox with developer portal and API documentation"
+      ],
+      "error": "No API signals found in HTML"
+    }
+  },
+  {
+    "name": "Xero",
+    "category": "Finance and Fintech",
+    "one_liner": "Cloud accounting platform for small businesses",
+    "auth_methods": [
+      "OAuth2"
+    ],
+    "access_model": "self_serve_trial",
+    "api_surface": "public_rest",
+    "api_breadth_note": "REST API for invoices, contacts, accounts, bank transactions, payroll, projects",
+    "mcp_status": "community_mcp_exists",
+    "buildability_verdict": "ready_today",
+    "main_blocker": "",
+    "evidence_url": "https://developer.xero.com/documentation/api/accounting/overview",
+    "confidence": "inferred",
+    "fetch_meta": {
+      "docs_status": 200,
+      "docs_fetched": false,
+      "body_length": 138441,
+      "parse_signals": [
+        "Fallback reason: Developer program with API documentation"
+      ],
+      "error": "No API signals found in HTML"
+    }
+  },
+  {
+    "name": "Brex",
+    "category": "Finance and Fintech",
+    "one_liner": "Corporate card and spend management platform",
+    "auth_methods": [
+      "OAuth2",
+      "token"
+    ],
+    "access_model": "self_serve_trial",
+    "api_surface": "public_rest",
+    "api_breadth_note": "REST API for accounts, cards, transactions, budgets, users, vendors",
+    "mcp_status": "none_found",
+    "buildability_verdict": "ready_today",
+    "main_blocker": "",
+    "evidence_url": "https://developer.brex.com/openapi/onboarding_api",
+    "confidence": "inferred",
+    "fetch_meta": {
+      "docs_status": 200,
+      "docs_fetched": false,
+      "body_length": 227089,
+      "parse_signals": [
+        "Fallback reason: Developer portal with API reference"
+      ],
+      "error": "No API signals found in HTML"
+    }
+  },
+  {
+    "name": "Ramp",
+    "category": "Finance and Fintech",
+    "one_liner": "A tool in the Finance and Fintech category.",
+    "auth_methods": [
+      "other/none-documented"
+    ],
+    "access_model": "self_serve_free",
+    "api_surface": "public_rest",
+    "api_breadth_note": "",
+    "mcp_status": "community_mcp_exists",
+    "buildability_verdict": "ready_today",
+    "main_blocker": "",
+    "evidence_url": "https://docs.ramp.com/reference/rest/overview",
+    "confidence": "verified",
+    "fetch_meta": {
+      "docs_status": 200,
+      "docs_fetched": true,
+      "body_length": 13035,
+      "parse_signals": [
+        "Found API surface: public_rest"
+      ],
+      "error": null
+    }
+  },
+  {
+    "name": "PitchBook",
+    "category": "Finance and Fintech",
+    "one_liner": "Financial data and research platform for private markets",
+    "auth_methods": [
+      "other/none-documented"
+    ],
+    "access_model": "partner_gated_contact_sales",
+    "api_surface": "none_found",
+    "api_breadth_note": "No public API found — proprietary data platform with paid subscription only",
+    "mcp_status": "none_found",
+    "buildability_verdict": "blocked",
+    "main_blocker": "No public API surface found.",
+    "evidence_url": "https://pitchbook.com/",
+    "confidence": "inferred",
+    "fetch_meta": {
+      "docs_status": 403,
+      "docs_fetched": false,
+      "body_length": 0,
+      "parse_signals": [
+        "Fallback reason: Enterprise data platform with no public API"
+      ],
+      "error": "HTTP Status 403"
+    }
+  },
+  {
+    "name": "NotebookLM",
+    "category": "AI Research and Media-native",
+    "one_liner": "Get documentation for Gemini for Google Cloud",
+    "auth_methods": [
+      "other/none-documented"
+    ],
+    "access_model": "partner_gated_contact_sales",
+    "api_surface": "public_rest",
+    "api_breadth_note": "",
+    "mcp_status": "community_mcp_exists",
+    "buildability_verdict": "possible_with_workaround",
+    "main_blocker": "API access requires approval or partnership.",
+    "evidence_url": "https://docs.cloud.google.com/gemini/docs",
+    "confidence": "verified",
+    "fetch_meta": {
+      "docs_status": 200,
+      "docs_fetched": true,
+      "body_length": 232343,
+      "parse_signals": [
+        "Found access model: partner_gated_contact_sales via /contact sales/i",
+        "Found API surface: public_rest"
+      ],
+      "error": null
+    }
+  },
+  {
+    "name": "Otter AI",
+    "category": "AI Research and Media-native",
+    "one_liner": "AI meeting assistant for transcription and note-taking",
+    "auth_methods": [
+      "API key"
+    ],
+    "access_model": "self_serve_free",
+    "api_surface": "partial/undocumented",
+    "api_breadth_note": "Limited API, primarily MCP server integration announced",
+    "mcp_status": "none_found",
+    "buildability_verdict": "possible_with_workaround",
+    "main_blocker": "API is undocumented or limited.",
+    "evidence_url": "https://help.otter.ai/hc/en-us",
+    "confidence": "inferred",
+    "fetch_meta": {
+      "docs_status": 200,
+      "docs_fetched": false,
+      "body_length": 40484,
+      "parse_signals": [
+        "Found access model: self_serve_trial via /trial/i",
+        "Fallback reason: Consumer product with limited public API, MCP server exists"
+      ],
+      "error": "No API signals found in HTML"
+    }
+  },
+  {
+    "name": "Fathom",
+    "category": "AI Research and Media-native",
+    "one_liner": "AI meeting assistant for recording and summarization",
+    "auth_methods": [
+      "other/none-documented"
+    ],
+    "access_model": "self_serve_free",
+    "api_surface": "none_found",
+    "api_breadth_note": "No public API documentation found — consumer SaaS product",
+    "mcp_status": "none_found",
+    "buildability_verdict": "blocked",
+    "main_blocker": "No public API surface found.",
+    "evidence_url": "https://fathom.video/users/sign_in",
+    "confidence": "inferred",
+    "fetch_meta": {
+      "docs_status": 200,
+      "docs_fetched": false,
+      "body_length": 9361,
+      "parse_signals": [
+        "Fallback reason: Consumer meeting tool with no documented API"
+      ],
+      "error": "No API signals found in HTML"
+    }
+  },
+  {
+    "name": "Consensus",
+    "category": "AI Research and Media-native",
+    "one_liner": "AI-powered academic research search engine",
+    "auth_methods": [
+      "API key"
+    ],
+    "access_model": "self_serve_free",
+    "api_surface": "partial/undocumented",
+    "api_breadth_note": "Limited public API information, primarily a search interface",
+    "mcp_status": "community_mcp_exists",
+    "buildability_verdict": "possible_with_workaround",
+    "main_blocker": "API is undocumented or limited.",
+    "evidence_url": "https://consensus.app/",
+    "confidence": "inferred",
+    "fetch_meta": {
+      "docs_status": 200,
+      "docs_fetched": false,
+      "body_length": 26934,
+      "parse_signals": [
+        "Fallback reason: Research tool with limited API documentation"
+      ],
+      "error": "No API signals found in HTML"
+    }
+  },
+  {
+    "name": "Reducto",
+    "category": "AI Research and Media-native",
+    "one_liner": "The agentic document platform for leading AI teams",
+    "auth_methods": [
+      "other/none-documented"
+    ],
+    "access_model": "self_serve_trial",
+    "api_surface": "public_rest",
+    "api_breadth_note": "",
+    "mcp_status": "none_found",
+    "buildability_verdict": "ready_today",
+    "main_blocker": "",
+    "evidence_url": "https://docs.reducto.ai/overview",
+    "confidence": "verified",
+    "fetch_meta": {
+      "docs_status": 200,
+      "docs_fetched": true,
+      "body_length": 358699,
+      "parse_signals": [
+        "Found access model: self_serve_trial via /pricing/i",
+        "Found API surface: public_rest"
+      ],
+      "error": null
+    }
+  },
+  {
+    "name": "Devin",
+    "category": "AI Research and Media-native",
+    "one_liner": "AI software engineering agent by Cognition Labs",
+    "auth_methods": [
+      "API key"
+    ],
+    "access_model": "self_serve_trial",
+    "api_surface": "partial/undocumented",
+    "api_breadth_note": "MCP server integration, limited REST API — primarily agent-based interaction",
+    "mcp_status": "community_mcp_exists",
+    "buildability_verdict": "possible_with_workaround",
+    "main_blocker": "API is undocumented or limited.",
+    "evidence_url": "https://docs.devin.ai/get-started/devin-intro",
+    "confidence": "inferred",
+    "fetch_meta": {
+      "docs_status": 200,
+      "docs_fetched": false,
+      "body_length": 1942190,
+      "parse_signals": [
+        "Fallback reason: AI agent product with MCP integration documented"
+      ],
+      "error": "No API signals found in HTML"
+    }
+  },
+  {
+    "name": "higgsfield",
+    "category": "AI Research and Media-native",
+    "one_liner": "AI video generation platform",
+    "auth_methods": [
+      "API key"
+    ],
+    "access_model": "self_serve_trial",
+    "api_surface": "partial/undocumented",
+    "api_breadth_note": "CLI tool with limited REST API documentation",
+    "mcp_status": "none_found",
+    "buildability_verdict": "possible_with_workaround",
+    "main_blocker": "API is undocumented or limited.",
+    "evidence_url": "https://higgsfield.ai/",
+    "confidence": "inferred",
+    "fetch_meta": {
+      "docs_status": 200,
+      "docs_fetched": false,
+      "body_length": 1315807,
+      "parse_signals": [
+        "Fallback reason: Newer AI product with limited public API docs"
+      ],
+      "error": "No API signals found in HTML"
+    }
+  },
+  {
+    "name": "Mermaid CLI",
+    "category": "AI Research and Media-native",
+    "one_liner": "Command-line tool for generating diagrams from text definitions",
+    "auth_methods": [
+      "other/none-documented"
+    ],
+    "access_model": "self_serve_free",
+    "api_surface": "none_found",
+    "api_breadth_note": "CLI tool (npm package), not a REST/GraphQL API service",
+    "mcp_status": "none_found",
+    "buildability_verdict": "blocked",
+    "main_blocker": "No public API surface found.",
+    "evidence_url": "https://github.com/mermaid-js/mermaid-cli",
+    "confidence": "inferred",
+    "fetch_meta": {
+      "docs_status": 200,
+      "docs_fetched": false,
+      "body_length": 393956,
+      "parse_signals": [
+        "Found access model: self_serve_trial via /pricing/i",
+        "Fallback reason: Open-source CLI tool, not an API service"
+      ],
+      "error": "No API signals found in HTML"
+    }
+  },
+  {
+    "name": "YouTube Transcript",
+    "category": "AI Research and Media-native",
+    "one_liner": "100 free credits to start. YouTube transcript API with video search, channel browsing, and playlist extraction. REST API, YouTube MCP for ChatGPT & Cl...",
+    "auth_methods": [
+      "API key",
+      "token"
+    ],
+    "access_model": "paid_plan_required",
+    "api_surface": "public_rest",
+    "api_breadth_note": "",
+    "mcp_status": "none_found",
+    "buildability_verdict": "ready_today",
+    "main_blocker": "",
+    "evidence_url": "https://transcriptapi.com/",
+    "confidence": "verified",
+    "fetch_meta": {
+      "docs_status": 200,
+      "docs_fetched": true,
+      "body_length": 235553,
+      "parse_signals": [
+        "Found auth: API key",
+        "Found auth: token",
+        "Found access model: paid_plan_required via /paid plan/i",
+        "Found API surface: public_rest",
+        "Found API surface: public_rest"
+      ],
+      "error": null
+    }
+  },
+  {
+    "name": "Grain",
+    "category": "AI Research and Media-native",
+    "one_liner": "Video meeting recording, transcription, and highlights platform",
+    "auth_methods": [
+      "OAuth2"
+    ],
+    "access_model": "self_serve_free",
+    "api_surface": "partial/undocumented",
+    "api_breadth_note": "Limited public API, integrations-focused",
+    "mcp_status": "none_found",
+    "buildability_verdict": "possible_with_workaround",
+    "main_blocker": "API is undocumented or limited.",
+    "evidence_url": "https://grain.com/",
+    "confidence": "inferred",
+    "fetch_meta": {
+      "docs_status": 200,
+      "docs_fetched": false,
+      "body_length": 168732,
+      "parse_signals": [
+        "Found access model: paid_plan_required via /paid plan/i",
+        "Fallback reason: Meeting tool with limited public API documentation"
+      ],
+      "error": "No API signals found in HTML"
+    }
+  }
+]

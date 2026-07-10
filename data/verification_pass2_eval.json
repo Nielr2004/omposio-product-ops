@@ -1,0 +1,723 @@
+[
+  {
+    "name": "HubSpot",
+    "category": "CRM and Sales",
+    "fields": {
+      "auth_methods": {
+        "pipeline": [
+          "other/none-documented"
+        ],
+        "ground_truth": [
+          "OAuth2",
+          "API key"
+        ],
+        "correct": null
+      },
+      "access_model": {
+        "pipeline": "self_serve_free",
+        "ground_truth": "self_serve_free",
+        "correct": null
+      },
+      "api_surface": {
+        "pipeline": "public_rest",
+        "ground_truth": "public_rest",
+        "correct": null
+      },
+      "mcp_status": {
+        "pipeline": "community_mcp_exists",
+        "ground_truth": "community_mcp_exists",
+        "correct": null
+      },
+      "buildability_verdict": {
+        "pipeline": "ready_today",
+        "ground_truth": "ready_today",
+        "correct": null
+      }
+    }
+  },
+  {
+    "name": "Close",
+    "category": "CRM and Sales",
+    "fields": {
+      "auth_methods": {
+        "pipeline": [
+          "OAuth2",
+          "API key"
+        ],
+        "ground_truth": [
+          "OAuth2",
+          "API key"
+        ],
+        "correct": null
+      },
+      "access_model": {
+        "pipeline": "self_serve_trial",
+        "ground_truth": "self_serve_trial",
+        "correct": null
+      },
+      "api_surface": {
+        "pipeline": "public_rest",
+        "ground_truth": "public_rest",
+        "correct": null
+      },
+      "mcp_status": {
+        "pipeline": "community_mcp_exists",
+        "ground_truth": "community_mcp_exists",
+        "correct": null
+      },
+      "buildability_verdict": {
+        "pipeline": "ready_today",
+        "ground_truth": "ready_today",
+        "correct": null
+      }
+    }
+  },
+  {
+    "name": "LiveAgent",
+    "category": "Support and Helpdesk",
+    "fields": {
+      "auth_methods": {
+        "pipeline": [
+          "API key"
+        ],
+        "ground_truth": [
+          "API key"
+        ],
+        "correct": null
+      },
+      "access_model": {
+        "pipeline": "self_serve_trial",
+        "ground_truth": "self_serve_trial",
+        "correct": null
+      },
+      "api_surface": {
+        "pipeline": "public_rest",
+        "ground_truth": "public_rest",
+        "correct": null
+      },
+      "mcp_status": {
+        "pipeline": "none_found",
+        "ground_truth": "none_found",
+        "correct": null
+      },
+      "buildability_verdict": {
+        "pipeline": "ready_today",
+        "ground_truth": "ready_today",
+        "correct": null
+      }
+    }
+  },
+  {
+    "name": "Plain",
+    "category": "Support and Helpdesk",
+    "fields": {
+      "auth_methods": {
+        "pipeline": [
+          "OAuth2",
+          "API key",
+          "token"
+        ],
+        "ground_truth": [
+          "API key"
+        ],
+        "correct": null
+      },
+      "access_model": {
+        "pipeline": "self_serve_free",
+        "ground_truth": "self_serve_free",
+        "correct": null
+      },
+      "api_surface": {
+        "pipeline": "public_graphql",
+        "ground_truth": "public_graphql",
+        "correct": null
+      },
+      "mcp_status": {
+        "pipeline": "community_mcp_exists",
+        "ground_truth": "community_mcp_exists",
+        "correct": null
+      },
+      "buildability_verdict": {
+        "pipeline": "ready_today",
+        "ground_truth": "ready_today",
+        "correct": null
+      }
+    }
+  },
+  {
+    "name": "WhatsApp Business",
+    "category": "Communications and Messaging",
+    "fields": {
+      "auth_methods": {
+        "pipeline": [
+          "OAuth2",
+          "token"
+        ],
+        "ground_truth": [
+          "OAuth2",
+          "token"
+        ],
+        "correct": null
+      },
+      "access_model": {
+        "pipeline": "self_serve_trial",
+        "ground_truth": "self_serve_free",
+        "correct": null
+      },
+      "api_surface": {
+        "pipeline": "public_rest",
+        "ground_truth": "public_rest",
+        "correct": null
+      },
+      "mcp_status": {
+        "pipeline": "none_found",
+        "ground_truth": "none_found",
+        "correct": null
+      },
+      "buildability_verdict": {
+        "pipeline": "ready_today",
+        "ground_truth": "ready_today",
+        "correct": null
+      }
+    }
+  },
+  {
+    "name": "Telegram",
+    "category": "Communications and Messaging",
+    "fields": {
+      "auth_methods": {
+        "pipeline": [
+          "token"
+        ],
+        "ground_truth": [
+          "token"
+        ],
+        "correct": null
+      },
+      "access_model": {
+        "pipeline": "self_serve_free",
+        "ground_truth": "self_serve_free",
+        "correct": null
+      },
+      "api_surface": {
+        "pipeline": "public_rest",
+        "ground_truth": "public_rest",
+        "correct": null
+      },
+      "mcp_status": {
+        "pipeline": "community_mcp_exists",
+        "ground_truth": "community_mcp_exists",
+        "correct": null
+      },
+      "buildability_verdict": {
+        "pipeline": "ready_today",
+        "ground_truth": "ready_today",
+        "correct": null
+      }
+    }
+  },
+  {
+    "name": "Meta Ads",
+    "category": "Marketing Ads Email and Social",
+    "fields": {
+      "auth_methods": {
+        "pipeline": [
+          "token"
+        ],
+        "ground_truth": [
+          "OAuth2",
+          "token"
+        ],
+        "correct": null
+      },
+      "access_model": {
+        "pipeline": "self_serve_trial",
+        "ground_truth": "self_serve_free",
+        "correct": null
+      },
+      "api_surface": {
+        "pipeline": "public_rest",
+        "ground_truth": "public_rest",
+        "correct": null
+      },
+      "mcp_status": {
+        "pipeline": "none_found",
+        "ground_truth": "none_found",
+        "correct": null
+      },
+      "buildability_verdict": {
+        "pipeline": "ready_today",
+        "ground_truth": "ready_today",
+        "correct": null
+      }
+    }
+  },
+  {
+    "name": "Mailchimp",
+    "category": "Marketing Ads Email and Social",
+    "fields": {
+      "auth_methods": {
+        "pipeline": [
+          "other/none-documented"
+        ],
+        "ground_truth": [
+          "OAuth2",
+          "API key"
+        ],
+        "correct": null
+      },
+      "access_model": {
+        "pipeline": "self_serve_free",
+        "ground_truth": "self_serve_free",
+        "correct": null
+      },
+      "api_surface": {
+        "pipeline": "public_rest",
+        "ground_truth": "public_rest",
+        "correct": null
+      },
+      "mcp_status": {
+        "pipeline": "community_mcp_exists",
+        "ground_truth": "community_mcp_exists",
+        "correct": null
+      },
+      "buildability_verdict": {
+        "pipeline": "ready_today",
+        "ground_truth": "ready_today",
+        "correct": null
+      }
+    }
+  },
+  {
+    "name": "BigCommerce",
+    "category": "Ecommerce",
+    "fields": {
+      "auth_methods": {
+        "pipeline": [
+          "token"
+        ],
+        "ground_truth": [
+          "OAuth2",
+          "API key"
+        ],
+        "correct": null
+      },
+      "access_model": {
+        "pipeline": "self_serve_trial",
+        "ground_truth": "self_serve_trial",
+        "correct": null
+      },
+      "api_surface": {
+        "pipeline": "public_graphql",
+        "ground_truth": "public_rest",
+        "correct": null
+      },
+      "mcp_status": {
+        "pipeline": "none_found",
+        "ground_truth": "none_found",
+        "correct": null
+      },
+      "buildability_verdict": {
+        "pipeline": "ready_today",
+        "ground_truth": "ready_today",
+        "correct": null
+      }
+    }
+  },
+  {
+    "name": "Squarespace",
+    "category": "Ecommerce",
+    "fields": {
+      "auth_methods": {
+        "pipeline": [
+          "OAuth2"
+        ],
+        "ground_truth": [
+          "OAuth2",
+          "API key"
+        ],
+        "correct": null
+      },
+      "access_model": {
+        "pipeline": "self_serve_free",
+        "ground_truth": "paid_plan_required",
+        "correct": null
+      },
+      "api_surface": {
+        "pipeline": "public_rest",
+        "ground_truth": "public_rest",
+        "correct": null
+      },
+      "mcp_status": {
+        "pipeline": "none_found",
+        "ground_truth": "none_found",
+        "correct": null
+      },
+      "buildability_verdict": {
+        "pipeline": "ready_today",
+        "ground_truth": "possible_with_workaround",
+        "correct": null
+      }
+    }
+  },
+  {
+    "name": "Bright Data",
+    "category": "Data SEO and Scraping",
+    "fields": {
+      "auth_methods": {
+        "pipeline": [
+          "API key",
+          "Basic"
+        ],
+        "ground_truth": [
+          "API key",
+          "Basic"
+        ],
+        "correct": null
+      },
+      "access_model": {
+        "pipeline": "self_serve_trial",
+        "ground_truth": "self_serve_trial",
+        "correct": null
+      },
+      "api_surface": {
+        "pipeline": "public_rest",
+        "ground_truth": "public_rest",
+        "correct": null
+      },
+      "mcp_status": {
+        "pipeline": "community_mcp_exists",
+        "ground_truth": "community_mcp_exists",
+        "correct": null
+      },
+      "buildability_verdict": {
+        "pipeline": "ready_today",
+        "ground_truth": "ready_today",
+        "correct": null
+      }
+    }
+  },
+  {
+    "name": "Firecrawl",
+    "category": "Data SEO and Scraping",
+    "fields": {
+      "auth_methods": {
+        "pipeline": [
+          "API key",
+          "token"
+        ],
+        "ground_truth": [
+          "API key"
+        ],
+        "correct": null
+      },
+      "access_model": {
+        "pipeline": "self_serve_free",
+        "ground_truth": "self_serve_free",
+        "correct": null
+      },
+      "api_surface": {
+        "pipeline": "public_rest",
+        "ground_truth": "public_rest",
+        "correct": null
+      },
+      "mcp_status": {
+        "pipeline": "community_mcp_exists",
+        "ground_truth": "community_mcp_exists",
+        "correct": null
+      },
+      "buildability_verdict": {
+        "pipeline": "ready_today",
+        "ground_truth": "ready_today",
+        "correct": null
+      }
+    }
+  },
+  {
+    "name": "Vercel",
+    "category": "Developer Infra and Data platforms",
+    "fields": {
+      "auth_methods": {
+        "pipeline": [
+          "token"
+        ],
+        "ground_truth": [
+          "OAuth2",
+          "token"
+        ],
+        "correct": null
+      },
+      "access_model": {
+        "pipeline": "self_serve_trial",
+        "ground_truth": "self_serve_free",
+        "correct": null
+      },
+      "api_surface": {
+        "pipeline": "public_rest",
+        "ground_truth": "public_rest",
+        "correct": null
+      },
+      "mcp_status": {
+        "pipeline": "community_mcp_exists",
+        "ground_truth": "community_mcp_exists",
+        "correct": null
+      },
+      "buildability_verdict": {
+        "pipeline": "ready_today",
+        "ground_truth": "ready_today",
+        "correct": null
+      }
+    }
+  },
+  {
+    "name": "GitHub",
+    "category": "Developer Infra and Data platforms",
+    "fields": {
+      "auth_methods": {
+        "pipeline": [
+          "OAuth2",
+          "token"
+        ],
+        "ground_truth": [
+          "OAuth2",
+          "token",
+          "API key"
+        ],
+        "correct": null
+      },
+      "access_model": {
+        "pipeline": "self_serve_trial",
+        "ground_truth": "self_serve_free",
+        "correct": null
+      },
+      "api_surface": {
+        "pipeline": "public_rest",
+        "ground_truth": "both",
+        "correct": null
+      },
+      "mcp_status": {
+        "pipeline": "official_mcp_exists",
+        "ground_truth": "official_mcp_exists",
+        "correct": null
+      },
+      "buildability_verdict": {
+        "pipeline": "ready_today",
+        "ground_truth": "ready_today",
+        "correct": null
+      }
+    }
+  },
+  {
+    "name": "Asana",
+    "category": "Productivity and Project Management",
+    "fields": {
+      "auth_methods": {
+        "pipeline": [
+          "OAuth2",
+          "token"
+        ],
+        "ground_truth": [
+          "OAuth2",
+          "token"
+        ],
+        "correct": null
+      },
+      "access_model": {
+        "pipeline": "self_serve_free",
+        "ground_truth": "self_serve_free",
+        "correct": null
+      },
+      "api_surface": {
+        "pipeline": "public_rest",
+        "ground_truth": "public_rest",
+        "correct": null
+      },
+      "mcp_status": {
+        "pipeline": "community_mcp_exists",
+        "ground_truth": "community_mcp_exists",
+        "correct": null
+      },
+      "buildability_verdict": {
+        "pipeline": "ready_today",
+        "ground_truth": "ready_today",
+        "correct": null
+      }
+    }
+  },
+  {
+    "name": "Monday.com",
+    "category": "Productivity and Project Management",
+    "fields": {
+      "auth_methods": {
+        "pipeline": [
+          "other/none-documented"
+        ],
+        "ground_truth": [
+          "OAuth2",
+          "API key"
+        ],
+        "correct": null
+      },
+      "access_model": {
+        "pipeline": "self_serve_free",
+        "ground_truth": "self_serve_free",
+        "correct": null
+      },
+      "api_surface": {
+        "pipeline": "public_rest",
+        "ground_truth": "public_graphql",
+        "correct": null
+      },
+      "mcp_status": {
+        "pipeline": "none_found",
+        "ground_truth": "none_found",
+        "correct": null
+      },
+      "buildability_verdict": {
+        "pipeline": "ready_today",
+        "ground_truth": "ready_today",
+        "correct": null
+      }
+    }
+  },
+  {
+    "name": "Xero",
+    "category": "Finance and Fintech",
+    "fields": {
+      "auth_methods": {
+        "pipeline": [
+          "OAuth2"
+        ],
+        "ground_truth": [
+          "OAuth2"
+        ],
+        "correct": null
+      },
+      "access_model": {
+        "pipeline": "self_serve_trial",
+        "ground_truth": "self_serve_trial",
+        "correct": null
+      },
+      "api_surface": {
+        "pipeline": "public_rest",
+        "ground_truth": "public_rest",
+        "correct": null
+      },
+      "mcp_status": {
+        "pipeline": "community_mcp_exists",
+        "ground_truth": "community_mcp_exists",
+        "correct": null
+      },
+      "buildability_verdict": {
+        "pipeline": "ready_today",
+        "ground_truth": "ready_today",
+        "correct": null
+      }
+    }
+  },
+  {
+    "name": "QuickBooks",
+    "category": "Finance and Fintech",
+    "fields": {
+      "auth_methods": {
+        "pipeline": [
+          "OAuth2"
+        ],
+        "ground_truth": [
+          "OAuth2"
+        ],
+        "correct": null
+      },
+      "access_model": {
+        "pipeline": "self_serve_free",
+        "ground_truth": "self_serve_free",
+        "correct": null
+      },
+      "api_surface": {
+        "pipeline": "public_rest",
+        "ground_truth": "public_rest",
+        "correct": null
+      },
+      "mcp_status": {
+        "pipeline": "none_found",
+        "ground_truth": "none_found",
+        "correct": null
+      },
+      "buildability_verdict": {
+        "pipeline": "ready_today",
+        "ground_truth": "ready_today",
+        "correct": null
+      }
+    }
+  },
+  {
+    "name": "Otter AI",
+    "category": "AI Research and Media-native",
+    "fields": {
+      "auth_methods": {
+        "pipeline": [
+          "API key"
+        ],
+        "ground_truth": [
+          "API key"
+        ],
+        "correct": null
+      },
+      "access_model": {
+        "pipeline": "self_serve_free",
+        "ground_truth": "self_serve_free",
+        "correct": null
+      },
+      "api_surface": {
+        "pipeline": "partial/undocumented",
+        "ground_truth": "partial/undocumented",
+        "correct": null
+      },
+      "mcp_status": {
+        "pipeline": "none_found",
+        "ground_truth": "community_mcp_exists",
+        "correct": null
+      },
+      "buildability_verdict": {
+        "pipeline": "possible_with_workaround",
+        "ground_truth": "possible_with_workaround",
+        "correct": null
+      }
+    }
+  },
+  {
+    "name": "Devin",
+    "category": "AI Research and Media-native",
+    "fields": {
+      "auth_methods": {
+        "pipeline": [
+          "API key"
+        ],
+        "ground_truth": [
+          "API key"
+        ],
+        "correct": null
+      },
+      "access_model": {
+        "pipeline": "self_serve_trial",
+        "ground_truth": "self_serve_trial",
+        "correct": null
+      },
+      "api_surface": {
+        "pipeline": "partial/undocumented",
+        "ground_truth": "partial/undocumented",
+        "correct": null
+      },
+      "mcp_status": {
+        "pipeline": "community_mcp_exists",
+        "ground_truth": "official_mcp_exists",
+        "correct": null
+      },
+      "buildability_verdict": {
+        "pipeline": "possible_with_workaround",
+        "ground_truth": "possible_with_workaround",
+        "correct": null
+      }
+    }
+  }
+]

@@ -1,0 +1,690 @@
+[
+  {
+    "name": "HubSpot",
+    "category": "CRM and Sales",
+    "evidence_url": "https://developers.hubspot.com/docs/api-reference/latest/overview",
+    "fields": {
+      "auth_methods": {
+        "pipeline": [
+          "other/none-documented"
+        ],
+        "ground_truth": ["OAuth2", "API key"],
+        "correct": null
+      },
+      "access_model": {
+        "pipeline": "self_serve_free",
+        "ground_truth": "self_serve_free",
+        "correct": null
+      },
+      "api_surface": {
+        "pipeline": "public_rest",
+        "ground_truth": "public_rest",
+        "correct": null
+      },
+      "mcp_status": {
+        "pipeline": "community_mcp_exists",
+        "ground_truth": "community_mcp_exists",
+        "correct": null
+      },
+      "buildability_verdict": {
+        "pipeline": "ready_today",
+        "ground_truth": "ready_today",
+        "correct": null
+      }
+    }
+  },
+  {
+    "name": "Close",
+    "category": "CRM and Sales",
+    "evidence_url": "https://developer.close.com/",
+    "fields": {
+      "auth_methods": {
+        "pipeline": [
+          "OAuth2",
+          "API key"
+        ],
+        "ground_truth": ["OAuth2", "API key"],
+        "correct": null
+      },
+      "access_model": {
+        "pipeline": "self_serve_trial",
+        "ground_truth": "self_serve_trial",
+        "correct": null
+      },
+      "api_surface": {
+        "pipeline": "public_rest",
+        "ground_truth": "public_rest",
+        "correct": null
+      },
+      "mcp_status": {
+        "pipeline": "community_mcp_exists",
+        "ground_truth": "community_mcp_exists",
+        "correct": null
+      },
+      "buildability_verdict": {
+        "pipeline": "ready_today",
+        "ground_truth": "ready_today",
+        "correct": null
+      }
+    }
+  },
+  {
+    "name": "LiveAgent",
+    "category": "Support and Helpdesk",
+    "evidence_url": "https://www.liveagent.com/features/api/",
+    "fields": {
+      "auth_methods": {
+        "pipeline": [
+          "API key"
+        ],
+        "ground_truth": ["API key"],
+        "correct": null
+      },
+      "access_model": {
+        "pipeline": "self_serve_trial",
+        "ground_truth": "self_serve_trial",
+        "correct": null
+      },
+      "api_surface": {
+        "pipeline": "public_rest",
+        "ground_truth": "public_rest",
+        "correct": null
+      },
+      "mcp_status": {
+        "pipeline": "none_found",
+        "ground_truth": "none_found",
+        "correct": null
+      },
+      "buildability_verdict": {
+        "pipeline": "ready_today",
+        "ground_truth": "ready_today",
+        "correct": null
+      }
+    }
+  },
+  {
+    "name": "Plain",
+    "category": "Support and Helpdesk",
+    "evidence_url": "https://www.plain.com/docs/graphql/introduction",
+    "fields": {
+      "auth_methods": {
+        "pipeline": [
+          "OAuth2",
+          "API key",
+          "token"
+        ],
+        "ground_truth": ["API key"],
+        "correct": null
+      },
+      "access_model": {
+        "pipeline": "self_serve_free",
+        "ground_truth": "self_serve_free",
+        "correct": null
+      },
+      "api_surface": {
+        "pipeline": "public_graphql",
+        "ground_truth": "public_graphql",
+        "correct": null
+      },
+      "mcp_status": {
+        "pipeline": "community_mcp_exists",
+        "ground_truth": "community_mcp_exists",
+        "correct": null
+      },
+      "buildability_verdict": {
+        "pipeline": "ready_today",
+        "ground_truth": "ready_today",
+        "correct": null
+      }
+    }
+  },
+  {
+    "name": "WhatsApp Business",
+    "category": "Communications and Messaging",
+    "evidence_url": "https://developers.facebook.com/documentation/business-messaging/whatsapp/about-the-platform",
+    "fields": {
+      "auth_methods": {
+        "pipeline": [
+          "OAuth2",
+          "token"
+        ],
+        "ground_truth": ["OAuth2", "token"],
+        "correct": null
+      },
+      "access_model": {
+        "pipeline": "self_serve_trial",
+        "ground_truth": "self_serve_free",
+        "correct": null
+      },
+      "api_surface": {
+        "pipeline": "public_rest",
+        "ground_truth": "public_rest",
+        "correct": null
+      },
+      "mcp_status": {
+        "pipeline": "none_found",
+        "ground_truth": "none_found",
+        "correct": null
+      },
+      "buildability_verdict": {
+        "pipeline": "ready_today",
+        "ground_truth": "ready_today",
+        "correct": null
+      }
+    }
+  },
+  {
+    "name": "Telegram",
+    "category": "Communications and Messaging",
+    "evidence_url": "https://core.telegram.org/bots/api",
+    "fields": {
+      "auth_methods": {
+        "pipeline": [
+          "token"
+        ],
+        "ground_truth": ["token"],
+        "correct": null
+      },
+      "access_model": {
+        "pipeline": "self_serve_free",
+        "ground_truth": "self_serve_free",
+        "correct": null
+      },
+      "api_surface": {
+        "pipeline": "public_rest",
+        "ground_truth": "public_rest",
+        "correct": null
+      },
+      "mcp_status": {
+        "pipeline": "community_mcp_exists",
+        "ground_truth": "community_mcp_exists",
+        "correct": null
+      },
+      "buildability_verdict": {
+        "pipeline": "ready_today",
+        "ground_truth": "ready_today",
+        "correct": null
+      }
+    }
+  },
+  {
+    "name": "Meta Ads",
+    "category": "Marketing Ads Email and Social",
+    "evidence_url": "https://developers.facebook.com/documentation/ads-commerce/marketing-api/overview",
+    "fields": {
+      "auth_methods": {
+        "pipeline": [
+          "other/none-documented"
+        ],
+        "ground_truth": ["OAuth2", "token"],
+        "correct": null
+      },
+      "access_model": {
+        "pipeline": "self_serve_trial",
+        "ground_truth": "self_serve_free",
+        "correct": null
+      },
+      "api_surface": {
+        "pipeline": "public_rest",
+        "ground_truth": "public_rest",
+        "correct": null
+      },
+      "mcp_status": {
+        "pipeline": "none_found",
+        "ground_truth": "none_found",
+        "correct": null
+      },
+      "buildability_verdict": {
+        "pipeline": "ready_today",
+        "ground_truth": "ready_today",
+        "correct": null
+      }
+    }
+  },
+  {
+    "name": "Mailchimp",
+    "category": "Marketing Ads Email and Social",
+    "evidence_url": "https://mailchimp.com/developer/marketing/api/",
+    "fields": {
+      "auth_methods": {
+        "pipeline": [
+          "other/none-documented"
+        ],
+        "ground_truth": ["OAuth2", "API key"],
+        "correct": null
+      },
+      "access_model": {
+        "pipeline": "self_serve_free",
+        "ground_truth": "self_serve_free",
+        "correct": null
+      },
+      "api_surface": {
+        "pipeline": "public_rest",
+        "ground_truth": "public_rest",
+        "correct": null
+      },
+      "mcp_status": {
+        "pipeline": "community_mcp_exists",
+        "ground_truth": "community_mcp_exists",
+        "correct": null
+      },
+      "buildability_verdict": {
+        "pipeline": "ready_today",
+        "ground_truth": "ready_today",
+        "correct": null
+      }
+    }
+  },
+  {
+    "name": "BigCommerce",
+    "category": "Ecommerce",
+    "evidence_url": "https://docs.bigcommerce.com/developer/api-reference/rest/admin/management/abandoned-carts",
+    "fields": {
+      "auth_methods": {
+        "pipeline": [
+          "token"
+        ],
+        "ground_truth": ["OAuth2", "API key"],
+        "correct": null
+      },
+      "access_model": {
+        "pipeline": "self_serve_trial",
+        "ground_truth": "self_serve_trial",
+        "correct": null
+      },
+      "api_surface": {
+        "pipeline": "public_graphql",
+        "ground_truth": "public_rest",
+        "correct": null
+      },
+      "mcp_status": {
+        "pipeline": "none_found",
+        "ground_truth": "none_found",
+        "correct": null
+      },
+      "buildability_verdict": {
+        "pipeline": "ready_today",
+        "ground_truth": "ready_today",
+        "correct": null
+      }
+    }
+  },
+  {
+    "name": "Squarespace",
+    "category": "Ecommerce",
+    "evidence_url": "https://developers.squarespace.com/commerce-apis/overview",
+    "fields": {
+      "auth_methods": {
+        "pipeline": [
+          "OAuth2"
+        ],
+        "ground_truth": ["OAuth2", "API key"],
+        "correct": null
+      },
+      "access_model": {
+        "pipeline": "self_serve_free",
+        "ground_truth": "paid_plan_required",
+        "correct": null
+      },
+      "api_surface": {
+        "pipeline": "public_rest",
+        "ground_truth": "public_rest",
+        "correct": null
+      },
+      "mcp_status": {
+        "pipeline": "none_found",
+        "ground_truth": "none_found",
+        "correct": null
+      },
+      "buildability_verdict": {
+        "pipeline": "ready_today",
+        "ground_truth": "possible_with_workaround",
+        "correct": null
+      }
+    }
+  },
+  {
+    "name": "Bright Data",
+    "category": "Data SEO and Scraping",
+    "evidence_url": "https://docs.brightdata.com/scraping-automation/web-scraper-api/overview",
+    "fields": {
+      "auth_methods": {
+        "pipeline": [
+          "API key",
+          "Basic"
+        ],
+        "ground_truth": ["API key", "Basic"],
+        "correct": null
+      },
+      "access_model": {
+        "pipeline": "self_serve_trial",
+        "ground_truth": "self_serve_trial",
+        "correct": null
+      },
+      "api_surface": {
+        "pipeline": "public_rest",
+        "ground_truth": "public_rest",
+        "correct": null
+      },
+      "mcp_status": {
+        "pipeline": "community_mcp_exists",
+        "ground_truth": "community_mcp_exists",
+        "correct": null
+      },
+      "buildability_verdict": {
+        "pipeline": "ready_today",
+        "ground_truth": "ready_today",
+        "correct": null
+      }
+    }
+  },
+  {
+    "name": "Firecrawl",
+    "category": "Data SEO and Scraping",
+    "evidence_url": "https://docs.firecrawl.dev/introduction",
+    "fields": {
+      "auth_methods": {
+        "pipeline": [
+          "API key",
+          "token"
+        ],
+        "ground_truth": ["API key"],
+        "correct": null
+      },
+      "access_model": {
+        "pipeline": "self_serve_free",
+        "ground_truth": "self_serve_free",
+        "correct": null
+      },
+      "api_surface": {
+        "pipeline": "public_rest",
+        "ground_truth": "public_rest",
+        "correct": null
+      },
+      "mcp_status": {
+        "pipeline": "community_mcp_exists",
+        "ground_truth": "community_mcp_exists",
+        "correct": null
+      },
+      "buildability_verdict": {
+        "pipeline": "ready_today",
+        "ground_truth": "ready_today",
+        "correct": null
+      }
+    }
+  },
+  {
+    "name": "Vercel",
+    "category": "Developer Infra and Data platforms",
+    "evidence_url": "https://vercel.com/docs/rest-api",
+    "fields": {
+      "auth_methods": {
+        "pipeline": [
+          "token"
+        ],
+        "ground_truth": ["OAuth2", "token"],
+        "correct": null
+      },
+      "access_model": {
+        "pipeline": "self_serve_trial",
+        "ground_truth": "self_serve_free",
+        "correct": null
+      },
+      "api_surface": {
+        "pipeline": "public_rest",
+        "ground_truth": "public_rest",
+        "correct": null
+      },
+      "mcp_status": {
+        "pipeline": "community_mcp_exists",
+        "ground_truth": "community_mcp_exists",
+        "correct": null
+      },
+      "buildability_verdict": {
+        "pipeline": "ready_today",
+        "ground_truth": "ready_today",
+        "correct": null
+      }
+    }
+  },
+  {
+    "name": "GitHub",
+    "category": "Developer Infra and Data platforms",
+    "evidence_url": "https://docs.github.com/en/rest",
+    "fields": {
+      "auth_methods": {
+        "pipeline": [
+          "OAuth2",
+          "token"
+        ],
+        "ground_truth": ["OAuth2", "token", "API key"],
+        "correct": null
+      },
+      "access_model": {
+        "pipeline": "self_serve_trial",
+        "ground_truth": "self_serve_free",
+        "correct": null
+      },
+      "api_surface": {
+        "pipeline": "public_rest",
+        "ground_truth": "both",
+        "correct": null
+      },
+      "mcp_status": {
+        "pipeline": "official_mcp_exists",
+        "ground_truth": "official_mcp_exists",
+        "correct": null
+      },
+      "buildability_verdict": {
+        "pipeline": "ready_today",
+        "ground_truth": "ready_today",
+        "correct": null
+      }
+    }
+  },
+  {
+    "name": "Asana",
+    "category": "Productivity and Project Management",
+    "evidence_url": "https://developers.asana.com/docs/overview",
+    "fields": {
+      "auth_methods": {
+        "pipeline": [
+          "OAuth2",
+          "token"
+        ],
+        "ground_truth": ["OAuth2", "token"],
+        "correct": null
+      },
+      "access_model": {
+        "pipeline": "self_serve_free",
+        "ground_truth": "self_serve_free",
+        "correct": null
+      },
+      "api_surface": {
+        "pipeline": "public_rest",
+        "ground_truth": "public_rest",
+        "correct": null
+      },
+      "mcp_status": {
+        "pipeline": "community_mcp_exists",
+        "ground_truth": "community_mcp_exists",
+        "correct": null
+      },
+      "buildability_verdict": {
+        "pipeline": "ready_today",
+        "ground_truth": "ready_today",
+        "correct": null
+      }
+    }
+  },
+  {
+    "name": "Monday.com",
+    "category": "Productivity and Project Management",
+    "evidence_url": "https://developer.monday.com/api-reference/reference",
+    "fields": {
+      "auth_methods": {
+        "pipeline": [
+          "other/none-documented"
+        ],
+        "ground_truth": ["OAuth2", "API key"],
+        "correct": null
+      },
+      "access_model": {
+        "pipeline": "self_serve_free",
+        "ground_truth": "self_serve_free",
+        "correct": null
+      },
+      "api_surface": {
+        "pipeline": "public_rest",
+        "ground_truth": "public_graphql",
+        "correct": null
+      },
+      "mcp_status": {
+        "pipeline": "none_found",
+        "ground_truth": "none_found",
+        "correct": null
+      },
+      "buildability_verdict": {
+        "pipeline": "ready_today",
+        "ground_truth": "ready_today",
+        "correct": null
+      }
+    }
+  },
+  {
+    "name": "Xero",
+    "category": "Finance and Fintech",
+    "evidence_url": "https://developer.xero.com/documentation/api/accounting/overview",
+    "fields": {
+      "auth_methods": {
+        "pipeline": [
+          "OAuth2"
+        ],
+        "ground_truth": ["OAuth2"],
+        "correct": null
+      },
+      "access_model": {
+        "pipeline": "self_serve_trial",
+        "ground_truth": "self_serve_trial",
+        "correct": null
+      },
+      "api_surface": {
+        "pipeline": "public_rest",
+        "ground_truth": "public_rest",
+        "correct": null
+      },
+      "mcp_status": {
+        "pipeline": "community_mcp_exists",
+        "ground_truth": "community_mcp_exists",
+        "correct": null
+      },
+      "buildability_verdict": {
+        "pipeline": "ready_today",
+        "ground_truth": "ready_today",
+        "correct": null
+      }
+    }
+  },
+  {
+    "name": "QuickBooks",
+    "category": "Finance and Fintech",
+    "evidence_url": "https://developer.intuit.com/app/developer/qbo/docs/api/accounting/all-entities/account",
+    "fields": {
+      "auth_methods": {
+        "pipeline": [
+          "OAuth2"
+        ],
+        "ground_truth": ["OAuth2"],
+        "correct": null
+      },
+      "access_model": {
+        "pipeline": "self_serve_free",
+        "ground_truth": "self_serve_free",
+        "correct": null
+      },
+      "api_surface": {
+        "pipeline": "public_rest",
+        "ground_truth": "public_rest",
+        "correct": null
+      },
+      "mcp_status": {
+        "pipeline": "none_found",
+        "ground_truth": "none_found",
+        "correct": null
+      },
+      "buildability_verdict": {
+        "pipeline": "ready_today",
+        "ground_truth": "ready_today",
+        "correct": null
+      }
+    }
+  },
+  {
+    "name": "Otter AI",
+    "category": "AI Research and Media-native",
+    "evidence_url": "https://help.otter.ai/hc/en-us",
+    "fields": {
+      "auth_methods": {
+        "pipeline": [
+          "API key"
+        ],
+        "ground_truth": ["API key"],
+        "correct": null
+      },
+      "access_model": {
+        "pipeline": "self_serve_free",
+        "ground_truth": "self_serve_free",
+        "correct": null
+      },
+      "api_surface": {
+        "pipeline": "partial/undocumented",
+        "ground_truth": "partial/undocumented",
+        "correct": null
+      },
+      "mcp_status": {
+        "pipeline": "none_found",
+        "ground_truth": "community_mcp_exists",
+        "correct": null
+      },
+      "buildability_verdict": {
+        "pipeline": "possible_with_workaround",
+        "ground_truth": "possible_with_workaround",
+        "correct": null
+      }
+    }
+  },
+  {
+    "name": "Devin",
+    "category": "AI Research and Media-native",
+    "evidence_url": "https://docs.devin.ai/get-started/devin-intro",
+    "fields": {
+      "auth_methods": {
+        "pipeline": [
+          "API key"
+        ],
+        "ground_truth": ["API key"],
+        "correct": null
+      },
+      "access_model": {
+        "pipeline": "self_serve_trial",
+        "ground_truth": "self_serve_trial",
+        "correct": null
+      },
+      "api_surface": {
+        "pipeline": "partial/undocumented",
+        "ground_truth": "partial/undocumented",
+        "correct": null
+      },
+      "mcp_status": {
+        "pipeline": "community_mcp_exists",
+        "ground_truth": "official_mcp_exists",
+        "correct": null
+      },
+      "buildability_verdict": {
+        "pipeline": "possible_with_workaround",
+        "ground_truth": "possible_with_workaround",
+        "correct": null
+      }
+    }
+  }
+]

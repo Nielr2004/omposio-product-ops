@@ -1,0 +1,1479 @@
+[
+  {
+    "name": "Salesforce",
+    "timestamp": "2026-07-10T15:18:42.182Z",
+    "meta": {
+      "docs_status": 200,
+      "docs_fetched": false,
+      "body_length": 17844,
+      "parse_signals": [
+        "Fallback reason: Well-documented enterprise platform with extensive public developer documentation"
+      ],
+      "error": "No API signals found in HTML"
+    }
+  },
+  {
+    "name": "HubSpot",
+    "timestamp": "2026-07-10T15:18:42.184Z",
+    "meta": {
+      "docs_status": 200,
+      "docs_fetched": true,
+      "body_length": 2673868,
+      "parse_signals": [
+        "Found API surface: public_rest"
+      ],
+      "error": null
+    }
+  },
+  {
+    "name": "Pipedrive",
+    "timestamp": "2026-07-10T15:18:42.184Z",
+    "meta": {
+      "docs_status": 200,
+      "docs_fetched": true,
+      "body_length": 1750157,
+      "parse_signals": [
+        "Found auth: OAuth2",
+        "Found access model: self_serve_trial via /pricing/i",
+        "Found API surface: public_rest",
+        "Found API surface: public_rest"
+      ],
+      "error": null
+    }
+  },
+  {
+    "name": "Attio",
+    "timestamp": "2026-07-10T15:18:44.730Z",
+    "meta": {
+      "docs_status": 200,
+      "docs_fetched": true,
+      "body_length": 361170,
+      "parse_signals": [
+        "Found API surface: public_rest"
+      ],
+      "error": null
+    }
+  },
+  {
+    "name": "Twenty",
+    "timestamp": "2026-07-10T15:18:44.730Z",
+    "meta": {
+      "docs_status": 404,
+      "docs_fetched": false,
+      "body_length": 0,
+      "parse_signals": [
+        "Fallback reason: Open-source project with public GitHub repo and docs"
+      ],
+      "error": "HTTP Status 404"
+    }
+  },
+  {
+    "name": "Podio",
+    "timestamp": "2026-07-10T15:18:44.730Z",
+    "meta": {
+      "docs_status": 200,
+      "docs_fetched": false,
+      "body_length": 19167,
+      "parse_signals": [
+        "Found auth: OAuth2",
+        "Found auth: API key",
+        "Found access model: self_serve_trial via /pricing/i",
+        "Fallback reason: Established platform with developer documentation"
+      ],
+      "error": "No API signals found in HTML"
+    }
+  },
+  {
+    "name": "Zoho CRM",
+    "timestamp": "2026-07-10T15:18:45.981Z",
+    "meta": {
+      "docs_status": 200,
+      "docs_fetched": true,
+      "body_length": 8248,
+      "parse_signals": [
+        "Found API surface: public_rest"
+      ],
+      "error": null
+    }
+  },
+  {
+    "name": "Close",
+    "timestamp": "2026-07-10T15:18:45.981Z",
+    "meta": {
+      "docs_status": 200,
+      "docs_fetched": true,
+      "body_length": 436967,
+      "parse_signals": [
+        "Found auth: OAuth2",
+        "Found auth: API key",
+        "Found access model: self_serve_trial via /pricing/i",
+        "Found API surface: public_rest",
+        "Found API surface: public_rest"
+      ],
+      "error": null
+    }
+  },
+  {
+    "name": "Copper",
+    "timestamp": "2026-07-10T15:18:45.981Z",
+    "meta": {
+      "docs_status": 200,
+      "docs_fetched": false,
+      "body_length": 71309,
+      "parse_signals": [
+        "Found auth: OAuth2",
+        "Fallback reason: Developer documentation available for REST API"
+      ],
+      "error": "No API signals found in HTML"
+    }
+  },
+  {
+    "name": "DealCloud",
+    "timestamp": "2026-07-10T15:18:48.349Z",
+    "meta": {
+      "docs_status": 200,
+      "docs_fetched": false,
+      "body_length": 110739,
+      "parse_signals": [
+        "Found auth: API key",
+        "Fallback reason: Enterprise platform, API access typically requires sales contact"
+      ],
+      "error": "No API signals found in HTML"
+    }
+  },
+  {
+    "name": "Zendesk",
+    "timestamp": "2026-07-10T15:18:48.349Z",
+    "meta": {
+      "docs_status": 200,
+      "docs_fetched": true,
+      "body_length": 87019,
+      "parse_signals": [
+        "Found API surface: public_rest"
+      ],
+      "error": null
+    }
+  },
+  {
+    "name": "Intercom",
+    "timestamp": "2026-07-10T15:18:48.349Z",
+    "meta": {
+      "docs_status": 200,
+      "docs_fetched": false,
+      "body_length": 366456,
+      "parse_signals": [
+        "Fallback reason: Well-documented REST API with developer portal"
+      ],
+      "error": "No API signals found in HTML"
+    }
+  },
+  {
+    "name": "Freshdesk",
+    "timestamp": "2026-07-10T15:18:50.212Z",
+    "meta": {
+      "docs_status": 200,
+      "docs_fetched": true,
+      "body_length": 3228565,
+      "parse_signals": [
+        "Found auth: API key",
+        "Found access model: paid_plan_required via /enterprise plan/i",
+        "Found API surface: public_rest",
+        "Found API surface: public_rest"
+      ],
+      "error": null
+    }
+  },
+  {
+    "name": "Front",
+    "timestamp": "2026-07-10T15:18:50.212Z",
+    "meta": {
+      "docs_status": 200,
+      "docs_fetched": true,
+      "body_length": 118168,
+      "parse_signals": [
+        "Found auth: OAuth2",
+        "Found API surface: public_rest",
+        "Found API surface: public_rest"
+      ],
+      "error": null
+    }
+  },
+  {
+    "name": "Pylon",
+    "timestamp": "2026-07-10T15:18:50.212Z",
+    "meta": {
+      "docs_status": 200,
+      "docs_fetched": false,
+      "body_length": 699215,
+      "parse_signals": [
+        "Fallback reason: Newer platform with limited public API surface"
+      ],
+      "error": "No API signals found in HTML"
+    }
+  },
+  {
+    "name": "LiveAgent",
+    "timestamp": "2026-07-10T15:18:52.648Z",
+    "meta": {
+      "docs_status": 200,
+      "docs_fetched": false,
+      "body_length": 295293,
+      "parse_signals": [
+        "Found access model: self_serve_trial via /trial/i",
+        "Fallback reason: API documentation available on developer site"
+      ],
+      "error": "No API signals found in HTML"
+    }
+  },
+  {
+    "name": "Plain",
+    "timestamp": "2026-07-10T15:18:52.648Z",
+    "meta": {
+      "docs_status": 200,
+      "docs_fetched": true,
+      "body_length": 312383,
+      "parse_signals": [
+        "Found auth: OAuth2",
+        "Found auth: API key",
+        "Found auth: token",
+        "Found API surface: public_graphql"
+      ],
+      "error": null
+    }
+  },
+  {
+    "name": "Help Scout",
+    "timestamp": "2026-07-10T15:18:52.648Z",
+    "meta": {
+      "docs_status": 200,
+      "docs_fetched": false,
+      "body_length": 8676,
+      "parse_signals": [
+        "Fallback reason: Developer portal with REST API docs"
+      ],
+      "error": "No API signals found in HTML"
+    }
+  },
+  {
+    "name": "Gorgias",
+    "timestamp": "2026-07-10T15:18:55.555Z",
+    "meta": {
+      "docs_status": 200,
+      "docs_fetched": true,
+      "body_length": 115243,
+      "parse_signals": [
+        "Found API surface: public_rest",
+        "Found API surface: public_rest",
+        "Found API surface: public_rest"
+      ],
+      "error": null
+    }
+  },
+  {
+    "name": "Gladly",
+    "timestamp": "2026-07-10T15:18:55.555Z",
+    "meta": {
+      "docs_status": 200,
+      "docs_fetched": true,
+      "body_length": 2220432,
+      "parse_signals": [
+        "Found auth: Basic",
+        "Found auth: token",
+        "Found API surface: public_rest",
+        "Found API surface: public_rest",
+        "Found API surface: public_rest"
+      ],
+      "error": null
+    }
+  },
+  {
+    "name": "Slack",
+    "timestamp": "2026-07-10T15:18:55.555Z",
+    "meta": {
+      "docs_status": 200,
+      "docs_fetched": false,
+      "body_length": 43810,
+      "parse_signals": [
+        "Found auth: OAuth2",
+        "Fallback reason: Extensive free-tier API with comprehensive docs"
+      ],
+      "error": "No API signals found in HTML"
+    }
+  },
+  {
+    "name": "Twilio",
+    "timestamp": "2026-07-10T15:18:56.739Z",
+    "meta": {
+      "docs_status": 200,
+      "docs_fetched": true,
+      "body_length": 158595,
+      "parse_signals": [
+        "Found access model: self_serve_trial via /trial/i",
+        "Found API surface: public_rest"
+      ],
+      "error": null
+    }
+  },
+  {
+    "name": "Zoho Cliq",
+    "timestamp": "2026-07-10T15:18:56.739Z",
+    "meta": {
+      "docs_status": 200,
+      "docs_fetched": true,
+      "body_length": 121355,
+      "parse_signals": [
+        "Found auth: OAuth2",
+        "Found auth: token",
+        "Found access model: self_serve_trial via /pricing/i",
+        "Found API surface: public_rest",
+        "Found API surface: public_rest",
+        "Found API surface: public_rest",
+        "Found API surface: public_rest"
+      ],
+      "error": null
+    }
+  },
+  {
+    "name": "Lark/Larksuite",
+    "timestamp": "2026-07-10T15:18:56.739Z",
+    "meta": {
+      "docs_status": 200,
+      "docs_fetched": false,
+      "body_length": 7322,
+      "parse_signals": [
+        "Fallback reason: Free platform with comprehensive developer docs"
+      ],
+      "error": "No API signals found in HTML"
+    }
+  },
+  {
+    "name": "Pumble",
+    "timestamp": "2026-07-10T15:18:59.191Z",
+    "meta": {
+      "docs_status": 200,
+      "docs_fetched": false,
+      "body_length": 205753,
+      "parse_signals": [
+        "Found access model: self_serve_trial via /pricing/i",
+        "Fallback reason: Consumer messaging app with no documented public API"
+      ],
+      "error": "No API signals found in HTML"
+    }
+  },
+  {
+    "name": "Discord",
+    "timestamp": "2026-07-10T15:18:59.191Z",
+    "meta": {
+      "docs_status": 200,
+      "docs_fetched": false,
+      "body_length": 374760,
+      "parse_signals": [
+        "Found auth: OAuth2",
+        "Fallback reason: Free platform with extensive public API docs"
+      ],
+      "error": "No API signals found in HTML"
+    }
+  },
+  {
+    "name": "Telegram",
+    "timestamp": "2026-07-10T15:18:59.191Z",
+    "meta": {
+      "docs_status": 200,
+      "docs_fetched": false,
+      "body_length": 790302,
+      "parse_signals": [
+        "Found auth: OAuth2",
+        "Fallback reason: Free bot API with comprehensive documentation"
+      ],
+      "error": "No API signals found in HTML"
+    }
+  },
+  {
+    "name": "WhatsApp Business",
+    "timestamp": "2026-07-10T15:19:04.073Z",
+    "meta": {
+      "docs_status": 200,
+      "docs_fetched": true,
+      "body_length": 1624772,
+      "parse_signals": [
+        "Found auth: OAuth2",
+        "Found auth: token",
+        "Found auth: token",
+        "Found access model: self_serve_trial via /pricing/i",
+        "Found API surface: public_rest"
+      ],
+      "error": null
+    }
+  },
+  {
+    "name": "Aircall",
+    "timestamp": "2026-07-10T15:19:04.073Z",
+    "meta": {
+      "docs_status": 200,
+      "docs_fetched": true,
+      "body_length": 864874,
+      "parse_signals": [
+        "Found auth: OAuth2",
+        "Found auth: API key",
+        "Found auth: token",
+        "Found auth: Basic",
+        "Found auth: token",
+        "Found access model: self_serve_trial via /trial/i",
+        "Found API surface: public_rest",
+        "Found API surface: public_rest"
+      ],
+      "error": null
+    }
+  },
+  {
+    "name": "Vonage",
+    "timestamp": "2026-07-10T15:19:04.073Z",
+    "meta": {
+      "docs_status": 200,
+      "docs_fetched": false,
+      "body_length": 69210,
+      "parse_signals": [
+        "Found access model: self_serve_trial via /pricing/i",
+        "Fallback reason: Free trial credits with public API documentation"
+      ],
+      "error": "No API signals found in HTML"
+    }
+  },
+  {
+    "name": "Google Ads",
+    "timestamp": "2026-07-10T15:19:10.371Z",
+    "meta": {
+      "docs_status": 200,
+      "docs_fetched": false,
+      "body_length": 180035,
+      "parse_signals": [
+        "Found auth: OAuth2",
+        "Fallback reason: Free API access with developer token approval"
+      ],
+      "error": "No API signals found in HTML"
+    }
+  },
+  {
+    "name": "Meta Ads",
+    "timestamp": "2026-07-10T15:19:10.371Z",
+    "meta": {
+      "docs_status": 200,
+      "docs_fetched": true,
+      "body_length": 2546647,
+      "parse_signals": [
+        "Found auth: token",
+        "Found access model: self_serve_trial via /pricing/i",
+        "Found API surface: public_rest"
+      ],
+      "error": null
+    }
+  },
+  {
+    "name": "LinkedIn Ads",
+    "timestamp": "2026-07-10T15:19:10.371Z",
+    "meta": {
+      "docs_status": 200,
+      "docs_fetched": false,
+      "body_length": 63344,
+      "parse_signals": [
+        "Fallback reason: Free API access with LinkedIn developer application"
+      ],
+      "error": "No API signals found in HTML"
+    }
+  },
+  {
+    "name": "GoHighLevel",
+    "timestamp": "2026-07-10T15:19:12.097Z",
+    "meta": {
+      "docs_status": 200,
+      "docs_fetched": false,
+      "body_length": 436178,
+      "parse_signals": [
+        "Fallback reason: Developer documentation on Stoplight"
+      ],
+      "error": "No API signals found in HTML"
+    }
+  },
+  {
+    "name": "Mailchimp",
+    "timestamp": "2026-07-10T15:19:12.097Z",
+    "meta": {
+      "docs_status": 200,
+      "docs_fetched": true,
+      "body_length": 731302,
+      "parse_signals": [
+        "Found API surface: public_rest"
+      ],
+      "error": null
+    }
+  },
+  {
+    "name": "Klaviyo",
+    "timestamp": "2026-07-10T15:19:12.097Z",
+    "meta": {
+      "docs_status": 200,
+      "docs_fetched": true,
+      "body_length": 1836309,
+      "parse_signals": [
+        "Found auth: OAuth2",
+        "Found auth: API key",
+        "Found API surface: public_rest",
+        "Found API surface: public_rest"
+      ],
+      "error": null
+    }
+  },
+  {
+    "name": "systeme.io",
+    "timestamp": "2026-07-10T15:19:18.187Z",
+    "meta": {
+      "docs_status": 404,
+      "docs_fetched": false,
+      "body_length": 0,
+      "parse_signals": [
+        "Fallback reason: Free tier with basic API documentation"
+      ],
+      "error": "HTTP Status 404"
+    }
+  },
+  {
+    "name": "Pinterest",
+    "timestamp": "2026-07-10T15:19:18.187Z",
+    "meta": {
+      "docs_status": 200,
+      "docs_fetched": true,
+      "body_length": 635509,
+      "parse_signals": [
+        "Found auth: OAuth2",
+        "Found auth: token",
+        "Found access model: self_serve_trial via /trial/i",
+        "Found API surface: public_rest",
+        "Found API surface: public_rest"
+      ],
+      "error": null
+    }
+  },
+  {
+    "name": "Threads/Meta",
+    "timestamp": "2026-07-10T15:19:18.187Z",
+    "meta": {
+      "docs_status": 200,
+      "docs_fetched": true,
+      "body_length": 1026254,
+      "parse_signals": [
+        "Found auth: token",
+        "Found API surface: public_rest"
+      ],
+      "error": null
+    }
+  },
+  {
+    "name": "SendGrid",
+    "timestamp": "2026-07-10T15:19:20.281Z",
+    "meta": {
+      "docs_status": 200,
+      "docs_fetched": true,
+      "body_length": 460002,
+      "parse_signals": [
+        "Found auth: API key",
+        "Found API surface: public_rest",
+        "Found API surface: public_rest"
+      ],
+      "error": null
+    }
+  },
+  {
+    "name": "Shopify",
+    "timestamp": "2026-07-10T15:19:20.281Z",
+    "meta": {
+      "docs_status": 200,
+      "docs_fetched": true,
+      "body_length": 355404,
+      "parse_signals": [
+        "Found API surface: public_graphql",
+        "Found API surface: public_rest"
+      ],
+      "error": null
+    }
+  },
+  {
+    "name": "WooCommerce",
+    "timestamp": "2026-07-10T15:19:20.281Z",
+    "meta": {
+      "docs_status": 200,
+      "docs_fetched": true,
+      "body_length": 224342,
+      "parse_signals": [
+        "Found auth: API key",
+        "Found access model: self_serve_trial via /pricing/i",
+        "Found API surface: public_rest",
+        "Found API surface: public_rest"
+      ],
+      "error": null
+    }
+  },
+  {
+    "name": "BigCommerce",
+    "timestamp": "2026-07-10T15:19:21.936Z",
+    "meta": {
+      "docs_status": 200,
+      "docs_fetched": true,
+      "body_length": 2225096,
+      "parse_signals": [
+        "Found auth: token",
+        "Found auth: token",
+        "Found access model: self_serve_trial via /pricing/i",
+        "Found API surface: public_graphql"
+      ],
+      "error": null
+    }
+  },
+  {
+    "name": "Salesforce Commerce Cloud",
+    "timestamp": "2026-07-10T15:19:21.936Z",
+    "meta": {
+      "docs_status": 200,
+      "docs_fetched": false,
+      "body_length": 19456,
+      "parse_signals": [
+        "Fallback reason: Enterprise platform, requires Salesforce account"
+      ],
+      "error": "No API signals found in HTML"
+    }
+  },
+  {
+    "name": "Magento/Adobe Commerce",
+    "timestamp": "2026-07-10T15:19:21.936Z",
+    "meta": {
+      "docs_status": 200,
+      "docs_fetched": true,
+      "body_length": 8288,
+      "parse_signals": [
+        "Found auth: OAuth2",
+        "Found auth: token",
+        "Found auth: token",
+        "Found API surface: public_graphql",
+        "Found API surface: public_rest",
+        "Found API surface: public_rest"
+      ],
+      "error": null
+    }
+  },
+  {
+    "name": "Squarespace",
+    "timestamp": "2026-07-10T15:19:24.199Z",
+    "meta": {
+      "docs_status": 200,
+      "docs_fetched": true,
+      "body_length": 69545,
+      "parse_signals": [
+        "Found auth: OAuth2",
+        "Found API surface: public_rest"
+      ],
+      "error": null
+    }
+  },
+  {
+    "name": "Ecwid",
+    "timestamp": "2026-07-10T15:19:24.199Z",
+    "meta": {
+      "docs_status": 200,
+      "docs_fetched": true,
+      "body_length": 665803,
+      "parse_signals": [
+        "Found API surface: public_rest"
+      ],
+      "error": null
+    }
+  },
+  {
+    "name": "Gumroad",
+    "timestamp": "2026-07-10T15:19:24.199Z",
+    "meta": {
+      "docs_status": 200,
+      "docs_fetched": false,
+      "body_length": 10884,
+      "parse_signals": [
+        "Fallback reason: Free to use with public API documentation"
+      ],
+      "error": "No API signals found in HTML"
+    }
+  },
+  {
+    "name": "Amazon Selling Partner",
+    "timestamp": "2026-07-10T15:19:27.514Z",
+    "meta": {
+      "docs_status": 200,
+      "docs_fetched": true,
+      "body_length": 1616564,
+      "parse_signals": [
+        "Found auth: API key",
+        "Found access model: self_serve_trial via /pricing/i",
+        "Found API surface: public_graphql",
+        "Found API surface: public_rest",
+        "Found API surface: public_rest",
+        "Found API surface: public_rest"
+      ],
+      "error": null
+    }
+  },
+  {
+    "name": "fanbasis",
+    "timestamp": "2026-07-10T15:19:27.514Z",
+    "meta": {
+      "docs_status": 200,
+      "docs_fetched": false,
+      "body_length": 242312,
+      "parse_signals": [
+        "Found access model: self_serve_trial via /trial/i",
+        "Fallback reason: Niche platform with no documented public API"
+      ],
+      "error": "No API signals found in HTML"
+    }
+  },
+  {
+    "name": "DataForSEO",
+    "timestamp": "2026-07-10T15:19:27.514Z",
+    "meta": {
+      "docs_status": 200,
+      "docs_fetched": true,
+      "body_length": 286190,
+      "parse_signals": [
+        "Found access model: self_serve_trial via /trial/i",
+        "Found API surface: public_rest",
+        "Found API surface: public_rest"
+      ],
+      "error": null
+    }
+  },
+  {
+    "name": "SE Ranking",
+    "timestamp": "2026-07-10T15:19:30.751Z",
+    "meta": {
+      "docs_status": 200,
+      "docs_fetched": true,
+      "body_length": 636641,
+      "parse_signals": [
+        "Found auth: API key",
+        "Found access model: self_serve_trial via /trial/i",
+        "Found API surface: public_rest",
+        "Found API surface: public_rest"
+      ],
+      "error": null
+    }
+  },
+  {
+    "name": "Ahrefs",
+    "timestamp": "2026-07-10T15:19:30.751Z",
+    "meta": {
+      "docs_status": 200,
+      "docs_fetched": true,
+      "body_length": 140640,
+      "parse_signals": [
+        "Found auth: OAuth2",
+        "Found auth: API key",
+        "Found access model: paid_plan_required via /enterprise plan/i",
+        "Found API surface: public_rest",
+        "Found API surface: public_rest"
+      ],
+      "error": null
+    }
+  },
+  {
+    "name": "MrScraper",
+    "timestamp": "2026-07-10T15:19:30.751Z",
+    "meta": {
+      "docs_status": 200,
+      "docs_fetched": false,
+      "body_length": 241230,
+      "parse_signals": [
+        "Found access model: self_serve_trial via /pricing/i",
+        "Fallback reason: Free tier with API documentation"
+      ],
+      "error": "No API signals found in HTML"
+    }
+  },
+  {
+    "name": "Apify",
+    "timestamp": "2026-07-10T15:19:32.275Z",
+    "meta": {
+      "docs_status": 200,
+      "docs_fetched": true,
+      "body_length": 187625,
+      "parse_signals": [
+        "Found auth: API key",
+        "Found auth: token",
+        "Found API surface: public_rest",
+        "Found API surface: public_rest"
+      ],
+      "error": null
+    }
+  },
+  {
+    "name": "Firecrawl",
+    "timestamp": "2026-07-10T15:19:32.275Z",
+    "meta": {
+      "docs_status": 200,
+      "docs_fetched": true,
+      "body_length": 1346670,
+      "parse_signals": [
+        "Found auth: API key",
+        "Found auth: token",
+        "Found API surface: public_rest"
+      ],
+      "error": null
+    }
+  },
+  {
+    "name": "Bright Data",
+    "timestamp": "2026-07-10T15:19:32.275Z",
+    "meta": {
+      "docs_status": 404,
+      "docs_fetched": false,
+      "body_length": 0,
+      "parse_signals": [
+        "Fallback reason: Trial available with API documentation"
+      ],
+      "error": "HTTP Status 404"
+    }
+  },
+  {
+    "name": "Sherlock",
+    "timestamp": "2026-07-10T15:19:34.204Z",
+    "meta": {
+      "docs_status": 200,
+      "docs_fetched": false,
+      "body_length": 323131,
+      "parse_signals": [
+        "Found access model: self_serve_trial via /pricing/i",
+        "Fallback reason: Open-source CLI tool on GitHub, not an API service"
+      ],
+      "error": "No API signals found in HTML"
+    }
+  },
+  {
+    "name": "Waterfall.io",
+    "timestamp": "2026-07-10T15:19:34.204Z",
+    "meta": {
+      "docs_status": 200,
+      "docs_fetched": false,
+      "body_length": 143211,
+      "parse_signals": [
+        "Found access model: self_serve_trial via /pricing/i",
+        "Fallback reason: Limited public API information available"
+      ],
+      "error": "No API signals found in HTML"
+    }
+  },
+  {
+    "name": "Clay",
+    "timestamp": "2026-07-10T15:19:34.204Z",
+    "meta": {
+      "docs_status": 200,
+      "docs_fetched": false,
+      "body_length": 210081,
+      "parse_signals": [
+        "Found access model: self_serve_trial via /pricing/i",
+        "Fallback reason: Primarily UI-driven with limited public API docs"
+      ],
+      "error": "No API signals found in HTML"
+    }
+  },
+  {
+    "name": "GitHub",
+    "timestamp": "2026-07-10T15:19:35.596Z",
+    "meta": {
+      "docs_status": 200,
+      "docs_fetched": true,
+      "body_length": 388610,
+      "parse_signals": [
+        "Found auth: OAuth2",
+        "Found auth: token",
+        "Found auth: token",
+        "Found access model: self_serve_trial via /pricing/i",
+        "Found API surface: public_rest",
+        "Found API surface: public_rest",
+        "Found API surface: public_rest"
+      ],
+      "error": null
+    }
+  },
+  {
+    "name": "Vercel",
+    "timestamp": "2026-07-10T15:19:35.596Z",
+    "meta": {
+      "docs_status": 200,
+      "docs_fetched": true,
+      "body_length": 788428,
+      "parse_signals": [
+        "Found auth: token",
+        "Found auth: token",
+        "Found access model: self_serve_trial via /pricing/i",
+        "Found API surface: public_rest",
+        "Found API surface: public_rest"
+      ],
+      "error": null
+    }
+  },
+  {
+    "name": "Netlify",
+    "timestamp": "2026-07-10T15:19:35.596Z",
+    "meta": {
+      "docs_status": 200,
+      "docs_fetched": true,
+      "body_length": 253475,
+      "parse_signals": [
+        "Found auth: OAuth2",
+        "Found auth: token",
+        "Found auth: token",
+        "Found auth: token",
+        "Found API surface: public_rest",
+        "Found API surface: public_rest",
+        "Found API surface: public_rest"
+      ],
+      "error": null
+    }
+  },
+  {
+    "name": "Cloudflare",
+    "timestamp": "2026-07-10T15:19:38.342Z",
+    "meta": {
+      "docs_status": 200,
+      "docs_fetched": true,
+      "body_length": 5572749,
+      "parse_signals": [
+        "Found auth: OAuth2",
+        "Found auth: token",
+        "Found API surface: public_rest",
+        "Found API surface: public_rest"
+      ],
+      "error": null
+    }
+  },
+  {
+    "name": "Supabase",
+    "timestamp": "2026-07-10T15:19:38.342Z",
+    "meta": {
+      "docs_status": 200,
+      "docs_fetched": true,
+      "body_length": 132511,
+      "parse_signals": [
+        "Found auth: API key",
+        "Found API surface: public_rest"
+      ],
+      "error": null
+    }
+  },
+  {
+    "name": "Neo4j",
+    "timestamp": "2026-07-10T15:19:38.342Z",
+    "meta": {
+      "docs_status": 200,
+      "docs_fetched": true,
+      "body_length": 41680,
+      "parse_signals": [
+        "Found access model: paid_plan_required via /paid plan/i",
+        "Found API surface: public_graphql",
+        "Found API surface: public_rest"
+      ],
+      "error": null
+    }
+  },
+  {
+    "name": "Snowflake",
+    "timestamp": "2026-07-10T15:19:41.116Z",
+    "meta": {
+      "docs_status": 200,
+      "docs_fetched": true,
+      "body_length": 632075,
+      "parse_signals": [
+        "Found auth: OAuth2",
+        "Found auth: token",
+        "Found auth: token",
+        "Found auth: token",
+        "Found API surface: public_rest",
+        "Found API surface: public_rest"
+      ],
+      "error": null
+    }
+  },
+  {
+    "name": "MongoDB Atlas",
+    "timestamp": "2026-07-10T15:19:41.116Z",
+    "meta": {
+      "docs_status": 200,
+      "docs_fetched": true,
+      "body_length": 1575503,
+      "parse_signals": [
+        "Found access model: self_serve_trial via /pricing/i",
+        "Found API surface: public_graphql",
+        "Found API surface: public_rest",
+        "Found API surface: public_rest"
+      ],
+      "error": null
+    }
+  },
+  {
+    "name": "Datadog",
+    "timestamp": "2026-07-10T15:19:41.116Z",
+    "meta": {
+      "docs_status": 200,
+      "docs_fetched": true,
+      "body_length": 1007268,
+      "parse_signals": [
+        "Found auth: OAuth2",
+        "Found auth: API key",
+        "Found auth: token",
+        "Found auth: token",
+        "Found access model: self_serve_trial via /trial/i",
+        "Found API surface: public_rest",
+        "Found API surface: public_rest"
+      ],
+      "error": null
+    }
+  },
+  {
+    "name": "Sentry",
+    "timestamp": "2026-07-10T15:19:42.732Z",
+    "meta": {
+      "docs_status": 200,
+      "docs_fetched": true,
+      "body_length": 282925,
+      "parse_signals": [
+        "Found API surface: public_rest"
+      ],
+      "error": null
+    }
+  },
+  {
+    "name": "Notion",
+    "timestamp": "2026-07-10T15:19:42.732Z",
+    "meta": {
+      "docs_status": 200,
+      "docs_fetched": true,
+      "body_length": 492746,
+      "parse_signals": [
+        "Found auth: OAuth2",
+        "Found auth: token",
+        "Found auth: token",
+        "Found auth: token",
+        "Found API surface: public_rest"
+      ],
+      "error": null
+    }
+  },
+  {
+    "name": "Airtable",
+    "timestamp": "2026-07-10T15:19:42.732Z",
+    "meta": {
+      "docs_status": 200,
+      "docs_fetched": false,
+      "body_length": 610548,
+      "parse_signals": [
+        "Fallback reason: Free tier with developer documentation"
+      ],
+      "error": "No API signals found in HTML"
+    }
+  },
+  {
+    "name": "Linear",
+    "timestamp": "2026-07-10T15:19:45.467Z",
+    "meta": {
+      "docs_status": 200,
+      "docs_fetched": true,
+      "body_length": 1638754,
+      "parse_signals": [
+        "Found auth: OAuth2",
+        "Found auth: API key",
+        "Found API surface: public_graphql"
+      ],
+      "error": null
+    }
+  },
+  {
+    "name": "Jira",
+    "timestamp": "2026-07-10T15:19:45.467Z",
+    "meta": {
+      "docs_status": 200,
+      "docs_fetched": true,
+      "body_length": 2916482,
+      "parse_signals": [
+        "Found auth: OAuth2",
+        "Found auth: Basic",
+        "Found auth: token",
+        "Found API surface: public_rest",
+        "Found API surface: public_rest"
+      ],
+      "error": null
+    }
+  },
+  {
+    "name": "Asana",
+    "timestamp": "2026-07-10T15:19:45.467Z",
+    "meta": {
+      "docs_status": 200,
+      "docs_fetched": true,
+      "body_length": 404242,
+      "parse_signals": [
+        "Found auth: OAuth2",
+        "Found auth: token",
+        "Found auth: token",
+        "Found API surface: public_rest",
+        "Found API surface: public_rest",
+        "Found API surface: public_rest"
+      ],
+      "error": null
+    }
+  },
+  {
+    "name": "Monday.com",
+    "timestamp": "2026-07-10T15:19:47.573Z",
+    "meta": {
+      "docs_status": 200,
+      "docs_fetched": true,
+      "body_length": 1024471,
+      "parse_signals": [
+        "Found API surface: public_rest",
+        "Found API surface: public_rest"
+      ],
+      "error": null
+    }
+  },
+  {
+    "name": "ClickUp",
+    "timestamp": "2026-07-10T15:19:47.573Z",
+    "meta": {
+      "docs_status": 200,
+      "docs_fetched": true,
+      "body_length": 328720,
+      "parse_signals": [
+        "Found auth: OAuth2",
+        "Found API surface: public_rest",
+        "Found API surface: public_rest"
+      ],
+      "error": null
+    }
+  },
+  {
+    "name": "Coda",
+    "timestamp": "2026-07-10T15:19:47.573Z",
+    "meta": {
+      "docs_status": 200,
+      "docs_fetched": true,
+      "body_length": 2565799,
+      "parse_signals": [
+        "Found auth: API key",
+        "Found auth: token",
+        "Found access model: self_serve_trial via /trial/i",
+        "Found API surface: public_rest",
+        "Found API surface: public_rest",
+        "Found API surface: public_rest",
+        "Found API surface: public_rest"
+      ],
+      "error": null
+    }
+  },
+  {
+    "name": "Smartsheet",
+    "timestamp": "2026-07-10T15:19:51.130Z",
+    "meta": {
+      "docs_status": 200,
+      "docs_fetched": true,
+      "body_length": 26158,
+      "parse_signals": [
+        "Found API surface: public_rest",
+        "Found API surface: public_rest"
+      ],
+      "error": null
+    }
+  },
+  {
+    "name": "Harvest",
+    "timestamp": "2026-07-10T15:19:51.130Z",
+    "meta": {
+      "docs_status": 200,
+      "docs_fetched": false,
+      "body_length": 16585,
+      "parse_signals": [
+        "Fallback reason: Trial available with REST API v2 documentation"
+      ],
+      "error": "No API signals found in HTML"
+    }
+  },
+  {
+    "name": "Stripe",
+    "timestamp": "2026-07-10T15:19:51.130Z",
+    "meta": {
+      "docs_status": 200,
+      "docs_fetched": true,
+      "body_length": 1205397,
+      "parse_signals": [
+        "Found auth: OAuth2",
+        "Found auth: API key",
+        "Found access model: partner_gated_contact_sales via /contact sales/i",
+        "Found API surface: public_rest"
+      ],
+      "error": null
+    }
+  },
+  {
+    "name": "Plaid",
+    "timestamp": "2026-07-10T15:19:53.593Z",
+    "meta": {
+      "docs_status": 200,
+      "docs_fetched": true,
+      "body_length": 78610,
+      "parse_signals": [
+        "Found auth: OAuth2",
+        "Found auth: API key",
+        "Found API surface: public_rest",
+        "Found API surface: public_rest",
+        "Found API surface: public_rest"
+      ],
+      "error": null
+    }
+  },
+  {
+    "name": "Binance",
+    "timestamp": "2026-07-10T15:19:53.593Z",
+    "meta": {
+      "docs_status": 200,
+      "docs_fetched": false,
+      "body_length": 355,
+      "parse_signals": [
+        "Fallback reason: Free API access with extensive documentation"
+      ],
+      "error": "No API signals found in HTML"
+    }
+  },
+  {
+    "name": "Paygent Connect",
+    "timestamp": "2026-07-10T15:19:53.593Z",
+    "meta": {
+      "docs_status": 200,
+      "docs_fetched": false,
+      "body_length": 383245,
+      "parse_signals": [
+        "Fallback reason: Requires merchant account through sales/partner channel"
+      ],
+      "error": "No API signals found in HTML"
+    }
+  },
+  {
+    "name": "iPayX",
+    "timestamp": "2026-07-10T15:19:58.472Z",
+    "meta": {
+      "docs_status": 200,
+      "docs_fetched": false,
+      "body_length": 9054,
+      "parse_signals": [
+        "Fallback reason: Newer platform with limited public documentation"
+      ],
+      "error": "No API signals found in HTML"
+    }
+  },
+  {
+    "name": "QuickBooks",
+    "timestamp": "2026-07-10T15:19:58.472Z",
+    "meta": {
+      "docs_status": 200,
+      "docs_fetched": false,
+      "body_length": 1200962,
+      "parse_signals": [
+        "Fallback reason: Free sandbox with developer portal and API documentation"
+      ],
+      "error": "No API signals found in HTML"
+    }
+  },
+  {
+    "name": "Xero",
+    "timestamp": "2026-07-10T15:19:58.472Z",
+    "meta": {
+      "docs_status": 200,
+      "docs_fetched": false,
+      "body_length": 138441,
+      "parse_signals": [
+        "Fallback reason: Developer program with API documentation"
+      ],
+      "error": "No API signals found in HTML"
+    }
+  },
+  {
+    "name": "Brex",
+    "timestamp": "2026-07-10T15:20:00.252Z",
+    "meta": {
+      "docs_status": 200,
+      "docs_fetched": false,
+      "body_length": 227089,
+      "parse_signals": [
+        "Fallback reason: Developer portal with API reference"
+      ],
+      "error": "No API signals found in HTML"
+    }
+  },
+  {
+    "name": "Ramp",
+    "timestamp": "2026-07-10T15:20:00.252Z",
+    "meta": {
+      "docs_status": 200,
+      "docs_fetched": true,
+      "body_length": 13035,
+      "parse_signals": [
+        "Found API surface: public_rest"
+      ],
+      "error": null
+    }
+  },
+  {
+    "name": "PitchBook",
+    "timestamp": "2026-07-10T15:20:00.252Z",
+    "meta": {
+      "docs_status": 403,
+      "docs_fetched": false,
+      "body_length": 0,
+      "parse_signals": [
+        "Fallback reason: Enterprise data platform with no public API"
+      ],
+      "error": "HTTP Status 403"
+    }
+  },
+  {
+    "name": "NotebookLM",
+    "timestamp": "2026-07-10T15:20:03.192Z",
+    "meta": {
+      "docs_status": 200,
+      "docs_fetched": true,
+      "body_length": 232343,
+      "parse_signals": [
+        "Found access model: partner_gated_contact_sales via /contact sales/i",
+        "Found API surface: public_rest"
+      ],
+      "error": null
+    }
+  },
+  {
+    "name": "Otter AI",
+    "timestamp": "2026-07-10T15:20:03.192Z",
+    "meta": {
+      "docs_status": 200,
+      "docs_fetched": false,
+      "body_length": 40484,
+      "parse_signals": [
+        "Found access model: self_serve_trial via /trial/i",
+        "Fallback reason: Consumer product with limited public API, MCP server exists"
+      ],
+      "error": "No API signals found in HTML"
+    }
+  },
+  {
+    "name": "Fathom",
+    "timestamp": "2026-07-10T15:20:03.192Z",
+    "meta": {
+      "docs_status": 200,
+      "docs_fetched": false,
+      "body_length": 9361,
+      "parse_signals": [
+        "Fallback reason: Consumer meeting tool with no documented API"
+      ],
+      "error": "No API signals found in HTML"
+    }
+  },
+  {
+    "name": "Consensus",
+    "timestamp": "2026-07-10T15:20:04.992Z",
+    "meta": {
+      "docs_status": 200,
+      "docs_fetched": false,
+      "body_length": 26934,
+      "parse_signals": [
+        "Fallback reason: Research tool with limited API documentation"
+      ],
+      "error": "No API signals found in HTML"
+    }
+  },
+  {
+    "name": "Reducto",
+    "timestamp": "2026-07-10T15:20:04.992Z",
+    "meta": {
+      "docs_status": 200,
+      "docs_fetched": true,
+      "body_length": 358699,
+      "parse_signals": [
+        "Found access model: self_serve_trial via /pricing/i",
+        "Found API surface: public_rest"
+      ],
+      "error": null
+    }
+  },
+  {
+    "name": "Devin",
+    "timestamp": "2026-07-10T15:20:04.992Z",
+    "meta": {
+      "docs_status": 200,
+      "docs_fetched": false,
+      "body_length": 1942190,
+      "parse_signals": [
+        "Fallback reason: AI agent product with MCP integration documented"
+      ],
+      "error": "No API signals found in HTML"
+    }
+  },
+  {
+    "name": "higgsfield",
+    "timestamp": "2026-07-10T15:20:06.868Z",
+    "meta": {
+      "docs_status": 200,
+      "docs_fetched": false,
+      "body_length": 1315807,
+      "parse_signals": [
+        "Fallback reason: Newer AI product with limited public API docs"
+      ],
+      "error": "No API signals found in HTML"
+    }
+  },
+  {
+    "name": "Mermaid CLI",
+    "timestamp": "2026-07-10T15:20:06.868Z",
+    "meta": {
+      "docs_status": 200,
+      "docs_fetched": false,
+      "body_length": 393956,
+      "parse_signals": [
+        "Found access model: self_serve_trial via /pricing/i",
+        "Fallback reason: Open-source CLI tool, not an API service"
+      ],
+      "error": "No API signals found in HTML"
+    }
+  },
+  {
+    "name": "YouTube Transcript",
+    "timestamp": "2026-07-10T15:20:06.868Z",
+    "meta": {
+      "docs_status": 200,
+      "docs_fetched": true,
+      "body_length": 235553,
+      "parse_signals": [
+        "Found auth: API key",
+        "Found auth: token",
+        "Found access model: paid_plan_required via /paid plan/i",
+        "Found API surface: public_rest",
+        "Found API surface: public_rest"
+      ],
+      "error": null
+    }
+  },
+  {
+    "name": "Grain",
+    "timestamp": "2026-07-10T15:20:07.940Z",
+    "meta": {
+      "docs_status": 200,
+      "docs_fetched": false,
+      "body_length": 168732,
+      "parse_signals": [
+        "Found access model: paid_plan_required via /paid plan/i",
+        "Fallback reason: Meeting tool with limited public API documentation"
+      ],
+      "error": "No API signals found in HTML"
+    }
+  }
+]
